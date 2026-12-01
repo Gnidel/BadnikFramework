@@ -195,7 +195,7 @@ public partial class SpecialStageManiaManager : Node
 
             //player.PlayerInventory.SetItemCount("specialstage_mach", Mach+1);
 
-            var emerald = GlobalItemSystem.GetItemCount(VictoryItem);
+            var emerald = player.PlayerInventory.GetItemCount(VictoryItem);
             if (emerald > 0)
             {
                 Victory(player);
