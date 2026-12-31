@@ -153,6 +153,9 @@ public partial class PlayersManager : Node3D
             player.GlobalRotation = this.GlobalRotation;
 
             var newSubviewport = ViewportContainerPrefab.Instantiate<SubViewportContainer>(); //FirstViewportContainerPrefab.Duplicate();
+            var subViewport = newSubviewport.GetNode<SubViewport>("./SubViewport");
+            newSubviewport.Resized += () =>
+                UpdatePlayerViewport2DSize(newSubviewport, subViewport);
             var camera = newSubviewport.GetNodeOrNull<PlayerCamera>("./SubViewport/Camera3D");
             if (camera != null)
             {
@@ -203,6 +206,29 @@ public partial class PlayersManager : Node3D
 
         GetTree().Paused = false;
         EmitSignal(SignalName.OnAfterSpawningDone);
+    }
+
+    static void UpdatePlayerViewport2DSize(
+        SubViewportContainer viewportContainer,
+        SubViewport subViewport
+    )
+    {
+        var viewportSize = viewportContainer.Size;
+        if (viewportSize.X <= 0 || viewportSize.Y <= 0)
+            return;
+
+        const float designWidth = 1920f;
+        const float designHeight = 1080f;
+        var uniformScale = Mathf.Min(
+            viewportSize.X / designWidth,
+            viewportSize.Y / designHeight
+        );
+        var logicalSize = new Vector2I(
+            Mathf.CeilToInt(viewportSize.X / uniformScale),
+            Mathf.CeilToInt(viewportSize.Y / uniformScale)
+        );
+        if (subViewport.Size2DOverride != logicalSize)
+            subViewport.Size2DOverride = logicalSize;
     }
 
     // NOTE: This is designed only around offset == -1 or == +1.

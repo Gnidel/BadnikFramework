@@ -31,11 +31,12 @@ public partial class MapUIMinimap : Control
 
     public override void _Process(double delta)
     {
+        var mapControl = MapUIControl.Instance;
         bool mapOpen =
-            MapUIControl.Instance != null
-            && GodotObject.IsInstanceValid(MapUIControl.Instance.MapUI)
-            && MapUIControl.Instance.MapUI.Visible;
-        Visible = !mapOpen;
+            mapControl != null
+            && GodotObject.IsInstanceValid(mapControl.MapUI)
+            && mapControl.MapUI.Visible;
+        Visible = mapControl != null && !mapOpen;
 
         var center = Size / 2f;
         var northDirection = Vector2.Up.Rotated(MinimapContent.MapRotation);
