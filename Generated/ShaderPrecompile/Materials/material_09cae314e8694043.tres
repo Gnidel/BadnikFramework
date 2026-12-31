@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Sonic/SonicSuper_super_sonic_gm_body-0000.png" id="1_byfxp"]
+
+[resource]
+resource_name = "super_sonic_gm_nose"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_byfxp")
+metallic = 1.0
+metadata/_gltf_primary_texture_coord = 0

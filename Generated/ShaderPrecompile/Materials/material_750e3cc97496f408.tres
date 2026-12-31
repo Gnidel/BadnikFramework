@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Particles/SuperAura/SuperAuraShader.tres" id="1_vsee6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vsee6")
+shader_parameter/TimeScale = 10.0

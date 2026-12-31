@@ -244,7 +244,12 @@ public partial class ShaderPrecompilator : Node
 
     private bool ShouldSkipDirectory(string path)
     {
-        return path.Equals("res://.godot", StringComparison.OrdinalIgnoreCase)
+        return path.Equals("res://Generated/ShaderPrecompile", StringComparison.OrdinalIgnoreCase)
+            || path.StartsWith(
+                "res://Generated/ShaderPrecompile/",
+                StringComparison.OrdinalIgnoreCase
+            )
+            || path.Equals("res://.godot", StringComparison.OrdinalIgnoreCase)
             || path.StartsWith("res://.godot/", StringComparison.OrdinalIgnoreCase)
             || path.Equals("res://android", StringComparison.OrdinalIgnoreCase)
             || path.StartsWith("res://android/", StringComparison.OrdinalIgnoreCase);
@@ -414,6 +419,48 @@ public partial class ShaderPrecompilator : Node
             {
                 GD.PushWarning(
                     "Failed to remove unused generated shader material "
+                        + resourcePath
+                        + " ("
+                        + removeError
+                        + ")."
+                );
+            }
+        }
+    }
+
+    private void ClearGeneratedMaterialManifestOutputs()
+    {
+        if (FileAccess.FileExists(MaterialManifestPath))
+        {
+            Error removeManifestError = DirAccess.RemoveAbsolute(
+                ProjectSettings.GlobalizePath(MaterialManifestPath)
+            );
+            if (removeManifestError != Error.Ok)
+            {
+                throw new InvalidOperationException(
+                    "Could not remove the previous material manifest ("
+                        + removeManifestError
+                        + ")."
+                );
+            }
+        }
+
+        const string generatedMaterialDirectory = "res://Generated/ShaderPrecompile/Materials";
+        foreach (string fileName in DirAccess.GetFilesAt(generatedMaterialDirectory))
+        {
+            if (!GeneratedMaterialFilePattern.IsMatch(fileName))
+            {
+                continue;
+            }
+
+            string resourcePath = generatedMaterialDirectory + "/" + fileName;
+            Error removeError = DirAccess.RemoveAbsolute(
+                ProjectSettings.GlobalizePath(resourcePath)
+            );
+            if (removeError != Error.Ok)
+            {
+                throw new InvalidOperationException(
+                    "Could not remove previous generated material "
                         + resourcePath
                         + " ("
                         + removeError
@@ -1377,6 +1424,20 @@ public partial class ShaderPrecompilator : Node
 
                 ResetMaterialScanState();
                 ResourceLoader.LoadThreadedRequest(NextScene);
+                if (generateMaterialManifest)
+                {
+                    try
+                    {
+                        ClearGeneratedMaterialManifestOutputs();
+                    }
+                    catch (Exception exception)
+                    {
+                        RecordMaterialScanFailure(exception);
+                        currentPhase = Phase.SHADERS;
+                        break;
+                    }
+                }
+
                 currentPhase = Phase.MATERIALS;
                 if (!generateMaterialManifest && FileAccess.FileExists(MaterialManifestPath))
                 {

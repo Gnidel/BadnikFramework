@@ -4,28 +4,28 @@ res://SonicAssets/Models/Sonic/materials/Uekawa/sonic_gm_eye.tres
 res://SonicAssets/Models/Sonic/materials/Uekawa/sonic_gm_shoes_sa2.tres
 res://SonicAssets/Models/Sonic/sonic_model.tscn::StandardMaterial3D_ck1y5
 res://SonicAssets/Models/Sonic/sonic_model.tscn::ShaderMaterial_u2gg2
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_kgaoc
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_11hru
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_s2iq5
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_6eluj
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_ib2bt
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_iijdo
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_fli7a
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_s723y
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_r5h6y
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_4b4u0
-res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_fh121
-res://Particles/SuperAura/superaura.blend::StandardMaterial3D_rmien
-res://Particles/SuperAura/[Particles] Super Aura.tscn::ShaderMaterial_2r20d
+res://Generated/ShaderPrecompile/Materials/material_211eb7b47211d7f8.tres
+res://Generated/ShaderPrecompile/Materials/material_7a65bf6e279f098c.tres
+res://Generated/ShaderPrecompile/Materials/material_706cf4232200f4a5.tres
+res://Generated/ShaderPrecompile/Materials/material_09cae314e8694043.tres
+res://Generated/ShaderPrecompile/Materials/material_fb90b1db6286d43a.tres
+res://Generated/ShaderPrecompile/Materials/material_f72ebb185ab5f51e.tres
+res://Generated/ShaderPrecompile/Materials/material_d39f5ce47eb7d50e.tres
+res://Generated/ShaderPrecompile/Materials/material_662eff07c32a9753.tres
+res://Generated/ShaderPrecompile/Materials/material_dfcb3675c14ff735.tres
+res://Generated/ShaderPrecompile/Materials/material_87966cc4ec462564.tres
+res://Generated/ShaderPrecompile/Materials/material_ad3649069b1efc9b.tres
+res://Generated/ShaderPrecompile/Materials/material_bbd09cebe25977e4.tres
+res://Generated/ShaderPrecompile/Materials/material_750e3cc97496f408.tres
 res://SonicAssets/Prefabs/Particles/GrindSpark/[Particles] run_trail.tscn::ParticleProcessMaterial_xfbkd
 res://SonicAssets/Prefabs/Particles/GrindSpark/[Particles] run_trail.tscn::StandardMaterial3D_kt4xs
-res://Particles/SuperAura/[Particles] Super Aura.tscn::ParticleProcessMaterial_dbnde
-res://Particles/SuperAura/[Particles] Super Aura.tscn::StandardMaterial3D_n1g2h
-res://SonicAssets/Models/Sonic/sonic_super_model.tscn::ParticleProcessMaterial_ivokh
-res://SonicAssets/Models/Sonic/sonic_super_model.tscn::StandardMaterial3D_0dpmg
-res://SonicAssets/Models/Sonic/sonic_super_model.tscn::StandardMaterial3D_2i0j6
-res://SonicAssets/Models/Sonic/sonic_super_model.tscn::StandardMaterial3D_ck1y5
-res://SonicAssets/Models/Sonic/sonic_super_model.tscn::ShaderMaterial_uooht
+res://Generated/ShaderPrecompile/Materials/material_a0a04bd79a59d5d1.tres
+res://Generated/ShaderPrecompile/Materials/material_4f4a3ddb5af16495.tres
+res://Generated/ShaderPrecompile/Materials/material_9198b467fd6301f1.tres
+res://Generated/ShaderPrecompile/Materials/material_3b8f61baadf193ad.tres
+res://Generated/ShaderPrecompile/Materials/material_2cd03e6a61a71ac2.tres
+res://Generated/ShaderPrecompile/Materials/material_cdc9b96d0bb7ad6a.tres
+res://Generated/ShaderPrecompile/Materials/material_83c95de7868c6fff.tres
 res://SonicAssets/Models/Items/Rings/Ring.blend::StandardMaterial3D_c5uji
 res://SonicAssets/Prefabs/Items/[item]_ring.tscn::ShaderMaterial_btw1k
 res://SonicAssets/Prefabs/Items/[item]_ring.tscn::ParticleProcessMaterial_bsup1
@@ -247,8 +247,8 @@ res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::StandardMaterial3D_
 res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ParticleProcessMaterial_x0rn0
 res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::StandardMaterial3D_1qv52
 res://SonicAssets/Prefabs/Interactables/Obstacles/EnemyAmmo/[obstacle]_egg_pawn_bullet.tscn::StandardMaterial3D_cbqua
-res://Generated/ShaderPrecompile/Materials/material_0a9ad90e07dac41c.tres
-res://Generated/ShaderPrecompile/Materials/material_15f5d24c145ce4fa.tres
+res://SonicAssets/Models/Interactables/DashRingDreamTeam.glb::StandardMaterial3D_tbxnc
+res://SonicAssets/Models/Interactables/DashRingDreamTeam.glb::StandardMaterial3D_5gf8s
 res://SonicAssets/Prefabs/Enemies/[enemy]_egg_chaser.tscn::ParticleProcessMaterial_ols1o
 res://SonicAssets/Prefabs/Enemies/[enemy]_egg_chaser.tscn::StandardMaterial3D_iprt8
 res://SonicAssets/Prefabs/Enemies/[enemy]_egg_chaser.tscn::StandardMaterial3D_12xi3
@@ -387,9 +387,9 @@ res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_body.tres
 res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_light.tres
 res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_arrow.tres
 res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_arrow_uvscroll.tres
-res://Generated/ShaderPrecompile/Materials/material_1f572a4b18b5ce18.tres
-res://Generated/ShaderPrecompile/Materials/material_26d4951e6d82675f.tres
-res://Generated/ShaderPrecompile/Materials/material_39702a3e926458fa.tres
+res://SonicAssets/Models/Interactables/grind_thorns.glb::StandardMaterial3D_8o61x
+res://SonicAssets/Models/Interactables/grind_thorns.glb::StandardMaterial3D_w58af
+res://SonicAssets/Models/Interactables/grind_thorns.glb::StandardMaterial3D_silrt
 res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ParticleProcessMaterial_ols1o
 res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::StandardMaterial3D_iprt8
 res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::StandardMaterial3D_12xi3
@@ -408,11 +408,11 @@ res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ShaderMaterial_dbns2
 res://SonicAssets/Models/Interactables/textures/pointmarker_metal2.tres
 res://SonicAssets/Models/Interactables/textures/pointmarker_metal.tres
 res://SonicAssets/Models/Interactables/textures/pointmarker_ball.tres
-res://Generated/ShaderPrecompile/Materials/material_8f7205516758c4e0.tres
-res://Games/Example game/Levels/DiscoHill/Textures/DiscoHillB1MobileSky.tres::PanoramaSkyMaterial_qeo8w
+res://SonicAssets/Prefabs/Interactables/[interactable]_checkpoint_sv.tscn::StandardMaterial3D_aybdp
+res://Generated/ShaderPrecompile/Materials/material_d64546b645875148.tres
 res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::ShaderMaterial_d3hvj
-res://Games/Example game/Levels/DiscoHill/Models/DiscoHillB1.blend::StandardMaterial3D_eknmp
-res://Games/Example game/Levels/DiscoHill/Models/DiscoHillB1.blend::StandardMaterial3D_pbyir
+res://Generated/ShaderPrecompile/Materials/material_4d5f20caa98c5c5d.tres
+res://Generated/ShaderPrecompile/Materials/material_4e6e8232ddb2ddcc.tres
 res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::StandardMaterial3D_116e7
 res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_vrxwv
 res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_sccfc
