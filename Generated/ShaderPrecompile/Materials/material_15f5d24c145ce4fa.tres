@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[ext_resource type="Texture2D" path="res://SonicAssets/Models/Interactables/DashRingDreamTeam_Image_3.png" id="1_03k7f"]
-
-[resource]
-resource_name = "common_prop_atlas_01"
-albedo_texture = ExtResource("1_03k7f")
-metallic = 1.0

@@ -1,6 +1,0 @@
-[gd_resource type="PanoramaSkyMaterial" format=3]
-
-[ext_resource type="Texture2D" path="res://Games/Example game/Levels/DiscoHill/Textures/DiscoHill2MobileSky.png" id="1_32ugt"]
-
-[resource]
-panorama = ExtResource("1_32ugt")
