@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Particles/AnimeSpeedLines/AnimeSpeedLinesShader.tres" id="1_h1y1h"]
+
+[resource]
+shader = ExtResource("1_h1y1h")
+shader_parameter/Color = Color(1, 1, 1, 1)
+shader_parameter/CenterScale = 0.7
+shader_parameter/Sharpness = 10.0
+shader_parameter/Spacing = 0.95
+shader_parameter/Opacity = 0.1

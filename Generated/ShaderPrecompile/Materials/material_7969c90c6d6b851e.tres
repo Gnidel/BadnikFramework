@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[sub_resource type="Shader" id="Shader_circle_mask"]
+code = "shader_type canvas_item;
+void fragment() {
+    vec4 color = texture(TEXTURE, UV);
+    float distance_from_center = length((UV - vec2(0.5)) * 2.0);
+    color.a *= 1.0 - smoothstep(0.97, 1.0, distance_from_center);
+    COLOR = color;
+}
+"
+
+[resource]
+shader = SubResource("Shader_circle_mask")

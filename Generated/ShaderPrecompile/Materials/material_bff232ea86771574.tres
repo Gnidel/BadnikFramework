@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Material" path="res://Materials/Outline.tres" id="1_7ghr5"]
+[ext_resource type="Shader" path="res://Shaders/UekawaShader.tres" id="2_ho3pi"]
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Enemies/textures/enm_spina_body_dif_HD.dds" id="3_npted"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_7ghr5")
+shader = ExtResource("2_ho3pi")
+shader_parameter/Albedo = ExtResource("3_npted")
+shader_parameter/DarkenThreshold = -0.75
+shader_parameter/HighlightThreashold = 0.3

@@ -1,0 +1,19 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Gradient" id="Gradient_jwsh1"]
+offsets = PackedFloat32Array(0.12973, 0.583784, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.501961, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_lm2eh"]
+gradient = SubResource("Gradient_jwsh1")
+
+[resource]
+emission_shape = 1
+emission_sphere_radius = 0.25
+spread = 5.0
+flatness = 0.25
+initial_velocity_min = 45.0
+initial_velocity_max = 45.0
+gravity = Vector3(0, 0, 0)
+color = Color(1, 1, 0, 1)
+color_ramp = SubResource("GradientTexture1D_lm2eh")

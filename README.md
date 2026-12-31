@@ -67,6 +67,14 @@ And much more!
 	- Backspace: Super Sonic
 	- Camera: Num8, Num2, Num4, Num6 or mouse	
 
+# Note on generated files
+
+## Shader precompilation manifest
+
+When the shader precompilation screen is run from Godot's editor, it scans
+resources and regenerates a material manifest automatically. It makes the shader
+precompilation faster in runtime because scanning could be skipped.
+
 # Credits:
 - Gnidel - this framework
 - Sega, Sonic Team: Everything Sonic related

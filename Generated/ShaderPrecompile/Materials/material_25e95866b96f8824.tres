@@ -1,0 +1,20 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Curve" id="Curve_qqntv"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.249071, 1), 0.0, 0.0, 0, 0, Vector2(0.754647, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_0eldi"]
+curve = SubResource("Curve_qqntv")
+
+[resource]
+angle_min = -180.0
+angle_max = 180.0
+direction = Vector3(0, 1, 0)
+spread = 10.0
+initial_velocity_min = 25.0
+initial_velocity_max = 25.0
+gravity = Vector3(0, 0, 0)
+scale_curve = SubResource("CurveTexture_0eldi")
+anim_speed_min = 1.0
+anim_speed_max = 2.0

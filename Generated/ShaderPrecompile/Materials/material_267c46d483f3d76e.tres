@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://SonicAssets/Stages/Death Egg/Models/DeathEggTop_ssz_metal_ym2_eseye01_dif.png" id="1_yw0ot"]
+
+[resource]
+resource_name = "Damage"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_yw0ot")
+roughness = 0.5
+metadata/_gltf_primary_texture_coord = 0

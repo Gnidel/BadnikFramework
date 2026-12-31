@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Shaders/ChromaticAberrationFilter.tres" id="1_f3gro"]
+
+[resource]
+shader = ExtResource("1_f3gro")
+shader_parameter/RedOffset = Vector2(-0.001, 0)
+shader_parameter/GreenOffset = Vector2(0.001, 0)
+shader_parameter/BlueOffset = Vector2(0.001, 0)
+shader_parameter/Strength = 0.5

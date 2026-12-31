@@ -1,0 +1,40 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Gradient" id="Gradient_hklo5"]
+offsets = PackedFloat32Array(0, 0.0829268, 0.536585, 0.897561, 1)
+colors = PackedColorArray(0.501961, 1, 1, 1, 1, 1, 1, 1, 0.501961, 1, 1, 1, 1, 1, 1, 1, 0.501961, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_6ky6b"]
+gradient = SubResource("Gradient_hklo5")
+
+[sub_resource type="Curve" id="Curve_3otyy"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.197425, 1), 0.0, 0.0, 0, 0, Vector2(0.497854, 0), 0.0, 0.0, 0, 0, Vector2(0.802575, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="CurveTexture" id="CurveTexture_0eu21"]
+curve = SubResource("Curve_3otyy")
+
+[sub_resource type="Curve" id="Curve_3adiu"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_5mcfg"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_ajjgh"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveXYZTexture" id="CurveXYZTexture_mim2n"]
+curve_x = SubResource("Curve_3adiu")
+curve_y = SubResource("Curve_5mcfg")
+curve_z = SubResource("Curve_ajjgh")
+
+[resource]
+gravity = Vector3(0, 0, 0)
+scale_min = 10.0
+scale_max = 10.0
+scale_curve = SubResource("CurveXYZTexture_mim2n")
+color_ramp = SubResource("GradientTexture1D_6ky6b")
+emission_curve = SubResource("CurveTexture_0eu21")

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Interactables/grind_thorns_cmn_obj_thorngrind_HD_stick-0000-cmn_obj_thorngrind_HD_stick-0000.png" id="1_dwsbp"]
+
+[resource]
+resource_name = "cmn_obj_thorngrind_HD_stick"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_dwsbp")
+metallic = 1.0

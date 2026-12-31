@@ -19,6 +19,10 @@ public partial class ShaderPrecompilator : Node
 
     [Export]
     public bool ScanTscnFiles = false;
+
+    [Export(PropertyHint.File, "*.txt")]
+    public string MaterialManifestPath = "res://Generated/ShaderPrecompile/materials.txt";
+
     private List<Material> materials = new List<Material>();
     private List<string> resources = new List<string>();
     private Dictionary<string, ResourceLoadHint> resourceLoadHints = new Dictionary<
@@ -39,7 +43,7 @@ public partial class ShaderPrecompilator : Node
     private double donePhaseDelayRemaining = 0.0;
     private string donePhaseStatusText = string.Empty;
     private const string ShaderPrecompileStatePath = "user://shader_precompile_state.txt";
-    private const string ShaderPrecompileStateVersion = "2";
+    private const string ShaderPrecompileStateVersion = "3";
     private const string TempMaterialCacheDirectory = "user://shader_precompile_cache";
     private const ulong ScanLoadTimeoutMilliseconds = 15000;
 
@@ -70,6 +74,10 @@ public partial class ShaderPrecompilator : Node
     private static readonly Regex SubResourceReferencePattern = new Regex(
         "SubResource\\(\"(?<id>[^\"]+)\"\\)",
         RegexOptions.Compiled
+    );
+    private static readonly Regex GeneratedMaterialFilePattern = new Regex(
+        "^material_[0-9a-f]{16}\\.tres$",
+        RegexOptions.IgnoreCase | RegexOptions.Compiled
     );
 
     enum Phase
@@ -123,6 +131,12 @@ public partial class ShaderPrecompilator : Node
 
     private bool IsTextSceneResource(string path)
     {
+        int subresourceSeparator = path.IndexOf("::", StringComparison.Ordinal);
+        if (subresourceSeparator >= 0)
+        {
+            path = path[..subresourceSeparator];
+        }
+
         return path.EndsWith(".tscn", StringComparison.OrdinalIgnoreCase);
     }
 
@@ -310,7 +324,9 @@ public partial class ShaderPrecompilator : Node
 
     private bool TryWriteTextFile(string path, string contents)
     {
-        Error dirError = DirAccess.MakeDirRecursiveAbsolute(path.GetBaseDir());
+        Error dirError = DirAccess.MakeDirRecursiveAbsolute(
+            ProjectSettings.GlobalizePath(path.GetBaseDir())
+        );
         if (dirError != Error.Ok && dirError != Error.AlreadyExists)
             return false;
 
@@ -322,12 +338,100 @@ public partial class ShaderPrecompilator : Node
         return true;
     }
 
+    private bool IsLaunchedFromEditor()
+    {
+        return OS.HasFeature("editor");
+    }
+
+    private bool TryGetManifestMaterialPath(Material material, int materialIndex, out string path)
+    {
+        path = material.ResourcePath;
+        if (
+            !string.IsNullOrEmpty(path)
+            && path.StartsWith("res://", StringComparison.Ordinal)
+            && ResourceLoader.Exists(path, "Material")
+        )
+        {
+            return true;
+        }
+
+        string materialKey = string.IsNullOrEmpty(material.ResourcePath)
+            ? materialIndex.ToString("D4")
+            : material.ResourcePath;
+        path =
+            "res://Generated/ShaderPrecompile/Materials/material_"
+            + GetStableHash(materialKey)
+            + ".tres";
+        Error directoryError = DirAccess.MakeDirRecursiveAbsolute(
+            ProjectSettings.GlobalizePath(path.GetBaseDir())
+        );
+        if (directoryError != Error.Ok && directoryError != Error.AlreadyExists)
+        {
+            GD.PushWarning(
+                "Failed to create generated material directory ("
+                    + directoryError
+                    + ")."
+            );
+            return false;
+        }
+
+        Error saveError = ResourceSaver.Save(material, path);
+        if (saveError == Error.Ok)
+        {
+            return true;
+        }
+
+        GD.PushWarning(
+            "Failed to save scanned material to "
+                + path
+                + " ("
+                + saveError
+                + ")."
+        );
+        return false;
+    }
+
+    private void RemoveUnusedGeneratedMaterials(HashSet<string> referencedPaths)
+    {
+        const string generatedMaterialDirectory = "res://Generated/ShaderPrecompile/Materials";
+        foreach (string fileName in DirAccess.GetFilesAt(generatedMaterialDirectory))
+        {
+            if (!GeneratedMaterialFilePattern.IsMatch(fileName))
+            {
+                continue;
+            }
+
+            string resourcePath = generatedMaterialDirectory + "/" + fileName;
+            if (referencedPaths.Contains(resourcePath))
+            {
+                continue;
+            }
+
+            Error removeError = DirAccess.RemoveAbsolute(
+                ProjectSettings.GlobalizePath(resourcePath)
+            );
+            if (removeError != Error.Ok)
+            {
+                GD.PushWarning(
+                    "Failed to remove unused generated shader material "
+                        + resourcePath
+                        + " ("
+                        + removeError
+                        + ")."
+                );
+            }
+        }
+    }
+
     private string GetShaderPrecompileStateKey()
     {
         string gameVersion = ProjectSettings
             .GetSetting("application/config/version", "0.0.0")
             .AsString();
-        return ShaderPrecompileStateVersion + "|" + gameVersion;
+        string manifestHash = FileAccess.FileExists(MaterialManifestPath)
+            ? GetStableHash(TryReadTextFile(MaterialManifestPath) ?? string.Empty)
+            : string.Empty;
+        return ShaderPrecompileStateVersion + "|" + gameVersion + "|" + manifestHash;
     }
 
     private bool HasCompletedShaderPrecompile()
@@ -558,6 +662,141 @@ public partial class ShaderPrecompilator : Node
                 currentPhase = Phase.SHADERS;
             }
         });
+    }
+
+    private void StartMaterialManifestLoadThread(List<string> materialPaths)
+    {
+        lock (materialScanStatusLock)
+        {
+            materialScanDisplayTotalResources = materialPaths.Count;
+        }
+
+        Task.Run(() =>
+        {
+            try
+            {
+                foreach (string materialPath in materialPaths)
+                {
+                    currentResourcePath = materialPath;
+                    UpdateMaterialScanProgress();
+
+                    try
+                    {
+                        Material material = LoadResourceForScan(
+                            materialPath,
+                            ResourceLoadHint.Material
+                        ) as Material;
+                        if (material == null)
+                        {
+                            throw new InvalidOperationException(
+                                "Manifest entry did not load as a material."
+                            );
+                        }
+
+                        QueueMaterial(material);
+                    }
+                    catch (Exception exception)
+                    {
+                        RecordMaterialScanFailure(exception, materialPath);
+                    }
+
+                    currentResource++;
+                }
+
+                if (materialPaths.Count == 0)
+                {
+                    RecordMaterialScanFailure(
+                        new InvalidOperationException("The material manifest is empty."),
+                        MaterialManifestPath
+                    );
+                }
+
+                currentResourcePath = string.Empty;
+                UpdateMaterialScanProgress();
+            }
+            catch (Exception exception)
+            {
+                RecordMaterialScanFailure(exception, MaterialManifestPath);
+            }
+            finally
+            {
+                currentPhase = Phase.SHADERS;
+            }
+        });
+    }
+
+    private List<string> ReadMaterialManifest()
+    {
+        using var file = FileAccess.Open(MaterialManifestPath, FileAccess.ModeFlags.Read);
+        if (file == null)
+        {
+            throw new InvalidOperationException(
+                "Could not open material manifest: " + MaterialManifestPath
+            );
+        }
+
+        List<string> materialPaths = new List<string>();
+        HashSet<string> uniquePaths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (string rawLine in file.GetAsText().Split('\n'))
+        {
+            string materialPath = rawLine.Trim().TrimEnd('\r');
+            if (
+                materialPath.Length == 0
+                || materialPath.StartsWith("#", StringComparison.Ordinal)
+                || !uniquePaths.Add(materialPath)
+            )
+                continue;
+
+            materialPaths.Add(materialPath);
+        }
+
+        return materialPaths;
+    }
+
+    private bool TryWriteMaterialManifest()
+    {
+        List<string> materialPaths = new List<string>();
+        HashSet<string> uniquePaths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        for (int materialIndex = 0; materialIndex < materials.Count; materialIndex++)
+        {
+            if (
+                !TryGetManifestMaterialPath(
+                    materials[materialIndex],
+                    materialIndex,
+                    out string materialPath
+                )
+            )
+            {
+                return false;
+            }
+
+            if (uniquePaths.Add(materialPath))
+            {
+                materialPaths.Add(materialPath);
+            }
+        }
+
+        if (materialPaths.Count == 0)
+        {
+            GD.PushWarning("Could not generate an empty material manifest.");
+            return false;
+        }
+
+        if (!TryWriteTextFile(MaterialManifestPath, string.Join("\n", materialPaths) + "\n"))
+        {
+            GD.PushWarning("Failed to write shader material manifest: " + MaterialManifestPath);
+            return false;
+        }
+
+        RemoveUnusedGeneratedMaterials(uniquePaths);
+
+        GD.Print(
+            "Generated shader material manifest with "
+                + materialPaths.Count
+                + " material(s): "
+                + MaterialManifestPath
+        );
+        return true;
     }
 
     private Dictionary<string, TextSubResourceSection> ParseTextSubResources(
@@ -1119,7 +1358,16 @@ public partial class ShaderPrecompilator : Node
             }
             case Phase.SCAN:
             {
-                if (HasCompletedShaderPrecompile())
+                bool generateMaterialManifest = IsLaunchedFromEditor();
+                GD.Print(
+                    "Shader precompile run from editor: "
+                        + generateMaterialManifest
+                        + "; ScanTscnFiles: "
+                        + ScanTscnFiles
+                        + "."
+                );
+
+                if (!generateMaterialManifest && HasCompletedShaderPrecompile())
                 {
                     ResourceLoader.LoadThreadedRequest(NextScene);
                     TextLabel.Text = "Loading...";
@@ -1130,9 +1378,26 @@ public partial class ShaderPrecompilator : Node
                 ResetMaterialScanState();
                 ResourceLoader.LoadThreadedRequest(NextScene);
                 currentPhase = Phase.MATERIALS;
-                StartMaterialScanThread();
+                if (!generateMaterialManifest && FileAccess.FileExists(MaterialManifestPath))
+                {
+                    try
+                    {
+                        StartMaterialManifestLoadThread(ReadMaterialManifest());
+                        TextLabel.Text = "Loading material manifest...";
+                    }
+                    catch (Exception exception)
+                    {
+                        RecordMaterialScanFailure(exception, MaterialManifestPath);
+                        currentPhase = Phase.SHADERS;
+                        TextLabel.Text = "Failed to read material manifest.";
+                    }
+                }
+                else
+                {
+                    StartMaterialScanThread();
+                    TextLabel.Text = "Scanning materials...";
+                }
 
-                TextLabel.Text = "Scanning materials...";
                 break;
             }
             case Phase.MATERIALS:
@@ -1175,12 +1440,12 @@ public partial class ShaderPrecompilator : Node
                                 + failureCount
                                 + " resource(s). Last failure: "
                                 + failureMessage
-                                + ". Skipping cached completion marker."
+                                + ". Skipping cached completion marker and material manifest."
                         );
                         BeginDonePhase(
                             "Shader precompilation failed.\nSkipped "
                                 + failureCount
-                                + " resource(s).\nLast failure: "
+                                + " resource(s).\nManifest not generated.\nLast failure: "
                                 + failureMessage,
                             2.0
                         );
@@ -1188,9 +1453,12 @@ public partial class ShaderPrecompilator : Node
                     else
                     {
                         GD.PushWarning(
-                            "Shader precompilation found no materials; skipping cached completion marker."
+                            "Shader precompilation found no materials; no material manifest was written."
                         );
-                        BeginDonePhase("Shader precompilation found no materials.", 1.0);
+                        BeginDonePhase(
+                            "Shader precompilation found no materials.\nNo manifest was written.",
+                            1.0
+                        );
                     }
                     break;
                 }
@@ -1211,13 +1479,26 @@ public partial class ShaderPrecompilator : Node
                                 + materials.Count
                                 + " material(s).\nSkipped "
                                 + failureCount
-                                + " resource(s).\nLast failure: "
+                                + " resource(s).\nManifest not generated.\nLast failure: "
                                 + failureMessage,
                             2.0
                         );
                     }
                     else
                     {
+                        if (IsLaunchedFromEditor())
+                        {
+                            bool manifestGenerated = TryWriteMaterialManifest();
+                            StoreCompletedShaderPrecompile();
+                            BeginDonePhase(
+                                manifestGenerated
+                                    ? "Material manifest generated."
+                                    : "Material manifest generation failed. See the output log.",
+                                2.0
+                            );
+                            break;
+                        }
+
                         StoreCompletedShaderPrecompile();
                         BeginDonePhase();
                     }

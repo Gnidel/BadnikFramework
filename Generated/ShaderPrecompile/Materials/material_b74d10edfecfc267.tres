@@ -1,0 +1,12 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Curve" id="Curve_3epms"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ksyh7"]
+curve = SubResource("Curve_3epms")
+
+[resource]
+gravity = Vector3(0, 0, 0)
+alpha_curve = SubResource("CurveTexture_ksyh7")

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Items/ChaosEmeralds/event_rock_km_emeraldbl_nrm.png" id="1_mcrf3"]
+
+[resource]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.501961)
+normal_enabled = true
+normal_texture = ExtResource("1_mcrf3")
