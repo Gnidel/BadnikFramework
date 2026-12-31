@@ -67,13 +67,13 @@ And much more!
 	- Backspace: Super Sonic
 	- Camera: Num8, Num2, Num4, Num6 or mouse	
 
-# Note on generated files
+# Documentation
 
-## Shader precompilation manifest
+- [Browse all documentation and tutorials](Docs/Index.md).
+- [Getting started](Docs/Getting%20started.md) - open, build, and run the example project.
+- [How to add a new stage](Docs/How%20to%20add%20a%20new%20stage.md) - create a stage and connect it to progression and the menu.
+- [Known issues and todos](Docs/Known%20issues%20and%20todos.md) - current improvement ideas and known limitations.
 
-When the shader precompilation screen is run from Godot's editor, it scans
-resources and regenerates a material manifest automatically. It makes the shader
-precompilation faster in runtime because scanning could be skipped.
 
 # Credits:
 - Gnidel - this framework
