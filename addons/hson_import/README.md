@@ -18,9 +18,9 @@ not just convenient — see point 6 below.
 ## Usage
 
 1. Select the `HsonImportNode`, set **Output** to the `Node3D` you want the layout spawned into.
-2. Either paste HSON JSON into **Source Json**, or point **Source File Path** at a `.hson`
-   file (the file path takes priority if both are set). You can use multiple HSON files
-   in separate lines - the HSONs will be combined.
+2. Either paste HSON JSON into **Source Json**, or point **Source File Paths** at one or more
+   `.hson` files, one path per line. If both file paths and pasted JSON are set, all sources
+   are loaded and combined.
 3. Fill in **Mapping** (HSON type -> prefab scene, lowercase keys) and **Path Mapping**
    (HSON `pathType` -> prefab scene, lowercase keys) as needed.
 4. Click **Import HSON** in the inspector. **Clear Output** wipes the output node's children
