@@ -34,7 +34,10 @@ public partial class CharacterSwapUi : ColorRect
         public HBoxContainer Row;
         public Control Banner;
         public TextureRect Artwork;
+        public Control PlayerIdentifierBadge;
+        public Label PlayerIdentifierLabel;
         public bool IsSelected;
+        public bool IsPlayerCharacter;
         public Tween Transition;
     }
 
@@ -96,15 +99,6 @@ public partial class CharacterSwapUi : ColorRect
             RebuildBanners();
         }
 
-        var requiredHeight =
-            banners.Count * (UnselectedBannerHeight + 10)
-            + (SelectedBannerHeight - UnselectedBannerHeight)
-            + (banners.Count - 1) * 8
-            + 2 * 32
-            + 2 * 4;
-        OffsetTop = -requiredHeight / 2;
-        OffsetBottom = requiredHeight / 2;
-
         if (OnePlayerUI.PlayerID < 0 || OnePlayerUI.PlayerID >= PlayerController.Instances.Count)
         {
             return;
@@ -125,12 +119,31 @@ public partial class CharacterSwapUi : ColorRect
         {
             var banner = banners[i];
             var selected = banner.Player == selectedPlayer;
-            if (selected != banner.IsSelected)
+            var isPlayerCharacter = IsPlayerCharacter(banner.Player);
+            if (selected != banner.IsSelected || isPlayerCharacter != banner.IsPlayerCharacter)
             {
-                AnimateBanner(banner, selected);
+                AnimateBanner(banner, selected, isPlayerCharacter);
                 banner.IsSelected = selected;
+                banner.IsPlayerCharacter = isPlayerCharacter;
             }
+
+            var playerIdentifier = GetPlayerIdentifier(banner.Player);
+            banner.PlayerIdentifierBadge.Visible = playerIdentifier.Length > 0;
+            banner.PlayerIdentifierLabel.Text = playerIdentifier;
         }
+
+        var requiredHeight = 0f;
+        requiredHeight += 2 * 32 + 2 * 4 + (banners.Count - 1) * 8;
+        foreach (var banner in banners)
+        {
+            var height =
+                banner.IsSelected || banner.IsPlayerCharacter
+                    ? SelectedBannerHeight
+                    : UnselectedBannerHeight;
+            requiredHeight += height + 10;
+        }
+        OffsetTop = -requiredHeight / 2;
+        OffsetBottom = requiredHeight / 2;
     }
 
     private bool RosterChanged()
@@ -214,6 +227,36 @@ public partial class CharacterSwapUi : ColorRect
         }
         banner.AddChild(artwork);
 
+        var playerIdentifierBadge = new Control
+        {
+            Position = new Vector2(8, 8),
+            Size = new Vector2(54, 32),
+            MouseFilter = Control.MouseFilterEnum.Ignore,
+        };
+        var playerIdentifierBackground = new ColorRect
+        {
+            AnchorRight = 1,
+            AnchorBottom = 1,
+            Color = new Color(0, 0, 0, 0.8f),
+            MouseFilter = Control.MouseFilterEnum.Ignore,
+        };
+        playerIdentifierBadge.AddChild(playerIdentifierBackground);
+
+        var playerIdentifierLabel = new Label
+        {
+            AnchorRight = 1,
+            AnchorBottom = 1,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Center,
+            MouseFilter = Control.MouseFilterEnum.Ignore,
+        };
+        playerIdentifierLabel.AddThemeFontSizeOverride("font_size", 22);
+        playerIdentifierLabel.AddThemeColorOverride("font_color", Colors.White);
+        playerIdentifierLabel.AddThemeColorOverride("font_outline_color", Colors.Black);
+        playerIdentifierLabel.AddThemeConstantOverride("outline_size", 4);
+        playerIdentifierBadge.AddChild(playerIdentifierLabel);
+        banner.AddChild(playerIdentifierBadge);
+
         var nameLabel = new Label
         {
             Text = player.CharacterName,
@@ -236,6 +279,8 @@ public partial class CharacterSwapUi : ColorRect
             Row = row,
             Banner = banner,
             Artwork = artwork,
+            PlayerIdentifierBadge = playerIdentifierBadge,
+            PlayerIdentifierLabel = playerIdentifierLabel,
         };
     }
 
@@ -290,7 +335,34 @@ public partial class CharacterSwapUi : ColorRect
         }
     }
 
-    private void AnimateBanner(CharacterBanner banner, bool selected)
+    private static bool IsPlayerCharacter(PlayerController player)
+    {
+        return player.NpcPartnerControl?.IsNpc != true;
+    }
+
+    private static string GetPlayerIdentifier(PlayerController player)
+    {
+        var identifiers = PlayersManager.PlayerIdentifiers;
+        if (
+            !IsPlayerCharacter(player)
+            || identifiers == null
+            || identifiers.Count < 2
+            || player.PlayerInput == null
+        )
+        {
+            return "";
+        }
+
+        for (var i = 0; i < identifiers.Count; i++)
+        {
+            if (identifiers[i] == player.PlayerInput.PlayerIdentifier)
+                return $"P{i + 1}";
+        }
+
+        return "";
+    }
+
+    private void AnimateBanner(CharacterBanner banner, bool selected, bool isPlayerCharacter)
     {
         banner.Transition?.Kill();
         banner.Transition = CreateTween();
@@ -298,8 +370,9 @@ public partial class CharacterSwapUi : ColorRect
         banner.Transition.SetTrans(Tween.TransitionType.Cubic);
         banner.Transition.SetEase(Tween.EaseType.Out);
 
-        var width = selected ? SelectedBannerWidth : UnselectedBannerWidth;
-        var height = selected ? SelectedBannerHeight : UnselectedBannerHeight;
+        var isLarge = selected || isPlayerCharacter;
+        var width = isLarge ? SelectedBannerWidth : UnselectedBannerWidth;
+        var height = isLarge ? SelectedBannerHeight : UnselectedBannerHeight;
         banner.Transition.TweenProperty(
             banner.Row,
             "custom_minimum_size",
@@ -315,7 +388,7 @@ public partial class CharacterSwapUi : ColorRect
         banner.Transition.TweenProperty(
             banner.Artwork,
             "modulate:a",
-            selected ? 1.0f : 0.5f,
+            selected ? 1.0f : isPlayerCharacter ? 0.8f : 0.5f,
             TransitionDuration
         );
     }
