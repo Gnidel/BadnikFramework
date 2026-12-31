@@ -24,8 +24,9 @@ public partial class GlobalItem : Node3D
 		}
         SaveData save = GlobalItemSystem.Load();
         if (
-            save.GlobalFlags.ContainsKey(RandomGlobalFlagID.ToString())
-            && save.GlobalFlags[RandomGlobalFlagID.ToString()] != 0
+            save.GlobalFlags.TryGetValue(RandomGlobalFlagID.ToString(), out var collected)
+            && collected != 0
+            && !CollectableItem.RespawnOnReload
         )
         {
             CollectableItem.QueueFree();

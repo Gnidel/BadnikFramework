@@ -8,7 +8,7 @@ public partial class UnlockSpecialStageOnCollect : Node
 
     void OnItemCollected(PlayerController collectorPlayer)
     {
-        var save = SaveData.Load();
+        var save = GlobalItemSystem.Load();
         save.UnlockLevel(StageToUnlock);
         save.Save();
     }

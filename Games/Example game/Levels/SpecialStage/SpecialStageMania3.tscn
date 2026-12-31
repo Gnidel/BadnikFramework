@@ -25,5 +25,6 @@ transform = Transform3D(-0.999997, 0, -8.7422514e-08, 0, 1, 0, 8.7422514e-08, 0,
 
 [node name="[Item] Chaos Emerald Yellow" parent="SpecialStage/RandomManiaSpecialStage/Path3D/PathFollow3D" index="0" unique_id=641432232 instance=ExtResource("2_qlmby")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+RespawnOnReload = true
 
 [editable path="SpecialStage"]

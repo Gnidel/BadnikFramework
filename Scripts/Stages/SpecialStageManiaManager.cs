@@ -130,6 +130,21 @@ public partial class SpecialStageManiaManager : Node
         GoalRing.ProcessMode = ProcessModeEnum.Disabled;
         GoalRing.NextLevel = CheckpointSystem.CheckpointScene;
         HomingTarget.Visible = false;
+
+        var foundVictoryItem = false;
+        foreach (var item in CollectableItem.Instances)
+        {
+            if (item.ItemName != VictoryItem)
+                continue;
+
+            item.OnItemCollected += OnVictoryItemCollected;
+            foundVictoryItem = true;
+        }
+
+        if (!foundVictoryItem)
+        {
+            GD.PushError($"Special stage victory item '{VictoryItem}' was not found.");
+        }
     }
 
     public override void _PhysicsProcess(double delta)
@@ -195,11 +210,6 @@ public partial class SpecialStageManiaManager : Node
 
             //player.PlayerInventory.SetItemCount("specialstage_mach", Mach+1);
 
-            var emerald = player.PlayerInventory.GetItemCount(VictoryItem);
-            if (emerald > 0)
-            {
-                Victory(player);
-            }
         }
 
         if (MachProgress >= 1)
@@ -227,12 +237,16 @@ public partial class SpecialStageManiaManager : Node
         MachProgressBar.Value = MachProgress * 100;
     }
 
+    void OnVictoryItemCollected(PlayerController winner)
+    {
+        if (!StageData.Instance.IsFinished)
+        {
+            Victory(winner);
+        }
+    }
+
     void Victory(PlayerController winner)
     {
-        var save = GlobalItemSystem.Load();
-        save.GlobalItems[VictoryItem] = 1;
-        save.Save();
-
         GoalRing.Visible = false;
         GoalRing.ProcessMode = ProcessModeEnum.Inherit;
         GoalRing.OnCollissionEnter(winner);
