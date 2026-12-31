@@ -41,5 +41,5 @@ Have fun!
 
 [node name="SplashScreenControl" type="Node" parent="." unique_id=217652417 node_paths=PackedStringArray("Content")]
 script = ExtResource("2_xgmxi")
-NextScene = "res://Games/Example game/Levels/MainMenu/shader_precompilation_screen.tscn"
+NextScene = "res://Games/Example game/Levels/MainMenu/main_menu.tscn"
 Content = NodePath("../RichTextLabel")

@@ -1,9 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[ext_resource type="Texture2D" path="res://Games/Example game/Levels/TestLevel/flat_a.png" id="1_0ydg5"]
-
-[resource]
-resource_name = "Flat"
-cull_mode = 2
-albedo_texture = ExtResource("1_0ydg5")
-roughness = 0.5

@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[ext_resource type="Texture2D" path="res://SonicAssets/Models/Sonic/textures/epm_ch_sng_yh1_spinball1_super.png" id="1_dddki"]
-
-[resource]
-transparency = 1
-albedo_texture = ExtResource("1_dddki")
-metallic = 0.5

@@ -1,6 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[ext_resource type="Texture2D" path="res://SonicAssets/Stages/Death Egg/Models/DeathEgg_ssz_metal_ym2_mplate11_dif.png" id="1_xj7s3"]
-
-[resource]
-albedo_texture = ExtResource("1_xj7s3")

@@ -1,8 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "B_BIG_envA_1.png"
-transparency = 4
-cull_mode = 2
-albedo_color = Color(0, 0, 0, 0.55789477)
-roughness = 0.45407033
