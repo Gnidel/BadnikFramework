@@ -23,6 +23,9 @@ public partial class CollectableItem : Node3D
     public bool IsAdditive = true;
 
     [Export]
+    public bool RespawnOnReload = false;
+
+    [Export]
     public GpuParticles3D particles;
 
     [Export]

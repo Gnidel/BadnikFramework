@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cjyqftshxj8i4" path="res://SonicAssets/Textures/RingParticle.png" id="5_6caiw"]
 [ext_resource type="PackedScene" uid="uid://bkt2qp7430moc" path="res://SonicAssets/Prefabs/Misc/homing_target.tscn" id="6_kg0fs"]
 [ext_resource type="Script" uid="uid://cm5hcnl8r6bgu" path="res://Scripts/Interactables/UnlockSpecialStageOnCollect.cs" id="7_3q8wu"]
+[ext_resource type="Script" uid="uid://fnc8iyq4x0eb" path="res://Scripts/Interactables/GlobalItem.cs" id="8_global"]
 
 [sub_resource type="Curve" id="Curve_idv40"]
 _limits = [0.0, 100.0, 0.0, 1.0]
@@ -115,6 +116,10 @@ visible = false
 [node name="UnlockSpecialStageOnCollect" type="Node" parent="." unique_id=1429671276]
 script = ExtResource("7_3q8wu")
 StageToUnlock = "SpecialStage6"
+
+[node name="GlobalItem" type="Node3D" parent="." node_paths=PackedStringArray("CollectableItem")]
+script = ExtResource("8_global")
+CollectableItem = NodePath("..")
 
 [connection signal="OnItemCollected" from="." to="UnlockSpecialStageOnCollect" method="OnItemCollected"]
 [connection signal="body_entered" from="AttractTrigger" to="." method="OnAttract"]
