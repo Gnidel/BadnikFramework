@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Interactables/DashRingDreamTeam_Image_5.png" id="1_vr71u"]
+
+[resource]
+resource_name = "common_prop_boost_ring_emissive"
+albedo_texture = ExtResource("1_vr71u")
+metallic = 1.0

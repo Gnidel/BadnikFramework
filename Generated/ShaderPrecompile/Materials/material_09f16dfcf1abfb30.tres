@@ -1,0 +1,29 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Curve" id="Curve_7hjtx"]
+_limits = [0.0, 0.25, 0.0, 1.0]
+_data = [Vector2(1, 0.5), 0.0, 0.0, 0, 0]
+point_count = 1
+
+[sub_resource type="Curve" id="Curve_33m0b"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.0987124, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Curve" id="Curve_qg5vj"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveXYZTexture" id="CurveXYZTexture_vbqyc"]
+curve_x = SubResource("Curve_7hjtx")
+curve_y = SubResource("Curve_33m0b")
+curve_z = SubResource("Curve_qg5vj")
+
+[resource]
+angle_min = -0.999989
+angle_max = 1.00001
+gravity = Vector3(0, 0, 0)
+scale_min = 5.0
+scale_max = 5.0
+scale_curve = SubResource("CurveXYZTexture_vbqyc")
+sub_emitter_mode = 1
+sub_emitter_frequency = 4.0

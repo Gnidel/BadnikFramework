@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Games/Example game/Levels/DiscoHill/Models/textures/NoiseGrid_a.png" id="1_1ena7"]
+[ext_resource type="Texture2D" path="res://Games/Example game/Levels/DiscoHill/Models/textures/NoiseGrid_e.png" id="2_0fd1l"]
+
+[resource]
+resource_name = "NoiseGrid"
+cull_mode = 2
+albedo_texture = ExtResource("1_1ena7")
+roughness = 0.5
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = ExtResource("2_0fd1l")

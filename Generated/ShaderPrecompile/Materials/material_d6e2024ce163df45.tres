@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Shaders/StandardWithUvScroll.tres" id="1_wyhgg"]
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Interactables/textures/cmn_metal_ms_panelbelt_dif.dds" id="2_yhp6f"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wyhgg")
+shader_parameter/ScrollSpeed = Vector2(0, 5)
+shader_parameter/Albedo = ExtResource("2_yhp6f")
+shader_parameter/Metallic = 1.0
+shader_parameter/Roughness = 0.5
+shader_parameter/Specular = 1.0

@@ -49,6 +49,7 @@ script = ExtResource("2_ocx14")
 TextLabel = NodePath("../RichTextLabel")
 MeshInstances = [NodePath("../Camera3D/MeshInstance3D"), NodePath("../Camera3D/MeshInstance3D2"), NodePath("../Camera3D/MeshInstance3D3"), NodePath("../Camera3D/MeshInstance3D4"), NodePath("../Camera3D/MeshInstance3D5"), NodePath("../Camera3D/MeshInstance3D6"), NodePath("../Camera3D/MeshInstance3D7"), NodePath("../Camera3D/MeshInstance3D8"), NodePath("../Camera3D/MeshInstance3D9")]
 NextScene = "res://Games/Example game/Levels/MainMenu/main_menu.tscn"
+ScanTscnFiles = true
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=516772529]
 

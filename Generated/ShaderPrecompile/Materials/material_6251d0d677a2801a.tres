@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Shaders/CanvasUVScroll.tres" id="1_3qn5y"]
+[ext_resource type="Texture2D" path="res://Misc/Loading/LoadingGrid2.png" id="2_5nh37"]
+
+[resource]
+shader = ExtResource("1_3qn5y")
+shader_parameter/TextureScale = Vector2(1, 1)
+shader_parameter/ScrollSpeed = Vector2(-1, 0)
+shader_parameter/Texture = ExtResource("2_5nh37")

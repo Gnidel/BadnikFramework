@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Material" path="res://Materials/Outline.tres" id="1_rs3y0"]
+[ext_resource type="Shader" path="res://Shaders/UekawaShader.tres" id="2_mx00w"]
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Eggman/Eggman_chr_eggman_beard20-0000-chr_eggman_beard20-0000.png" id="3_kxouw"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_rs3y0")
+shader = ExtResource("2_mx00w")
+shader_parameter/Albedo = ExtResource("3_kxouw")
+shader_parameter/DarkenThreshold = -0.75
+shader_parameter/HighlightThreashold = 0.3

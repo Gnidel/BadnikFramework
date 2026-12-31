@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Material" path="res://Materials/Outline.tres" id="1_mlsga"]
+[ext_resource type="Shader" path="res://Shaders/UekawaShader.tres" id="2_fp1if"]
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Interactables/textures/cmn_obj_jumpall_dif_HD.dds" id="3_bumgc"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_mlsga")
+shader = ExtResource("2_fp1if")
+shader_parameter/Albedo = ExtResource("3_bumgc")
+shader_parameter/DarkenThreshold = -0.75
+shader_parameter/HighlightThreashold = 0.3

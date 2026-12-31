@@ -1,0 +1,1191 @@
+res://SonicAssets/Models/Sonic/materials/Uekawa/sonic_gm_body.tres
+res://SonicAssets/Models/Sonic/materials/Uekawa/sonic_gm_cloth.tres
+res://SonicAssets/Models/Sonic/materials/Uekawa/sonic_gm_eye.tres
+res://SonicAssets/Models/Sonic/materials/Uekawa/sonic_gm_shoes_sa2.tres
+res://SonicAssets/Models/Sonic/sonic_model.tscn::StandardMaterial3D_ck1y5
+res://SonicAssets/Models/Sonic/sonic_model.tscn::ShaderMaterial_u2gg2
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_kgaoc
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_11hru
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_s2iq5
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_6eluj
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_ib2bt
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_iijdo
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_fli7a
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_s723y
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_r5h6y
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_4b4u0
+res://SonicAssets/Models/Sonic/SonicSuper.glb::StandardMaterial3D_fh121
+res://Particles/SuperAura/superaura.blend::StandardMaterial3D_rmien
+res://Particles/SuperAura/[Particles] Super Aura.tscn::ShaderMaterial_2r20d
+res://SonicAssets/Prefabs/Particles/GrindSpark/[Particles] run_trail.tscn::ParticleProcessMaterial_xfbkd
+res://SonicAssets/Prefabs/Particles/GrindSpark/[Particles] run_trail.tscn::StandardMaterial3D_kt4xs
+res://Particles/SuperAura/[Particles] Super Aura.tscn::ParticleProcessMaterial_dbnde
+res://Particles/SuperAura/[Particles] Super Aura.tscn::StandardMaterial3D_n1g2h
+res://SonicAssets/Models/Sonic/sonic_super_model.tscn::ParticleProcessMaterial_ivokh
+res://SonicAssets/Models/Sonic/sonic_super_model.tscn::StandardMaterial3D_0dpmg
+res://SonicAssets/Models/Sonic/sonic_super_model.tscn::StandardMaterial3D_2i0j6
+res://SonicAssets/Models/Sonic/sonic_super_model.tscn::StandardMaterial3D_ck1y5
+res://SonicAssets/Models/Sonic/sonic_super_model.tscn::ShaderMaterial_uooht
+res://SonicAssets/Models/Items/Rings/Ring.blend::StandardMaterial3D_c5uji
+res://SonicAssets/Prefabs/Items/[item]_ring.tscn::ShaderMaterial_btw1k
+res://SonicAssets/Prefabs/Items/[item]_ring.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_ring.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Particles/GrindSpark/[Particles] grind_trail.tscn::ParticleProcessMaterial_mnmgv
+res://SonicAssets/Prefabs/Particles/GrindSpark/[Particles] grind_trail.tscn::StandardMaterial3D_tsap8
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_wjr38
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::StandardMaterial3D_amd6a
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_57tsf
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_rhfmy
+res://SonicAssets/Prefabs/Particles/Shockwave/Shockwave.res::StandardMaterial3D_0dpmg
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_71tld
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::StandardMaterial3D_gnk6s
+res://SonicAssets/Prefabs/Particles/GrindSpark/[particles]_grind_sparks.tscn::ParticleProcessMaterial_uc8lh
+res://SonicAssets/Prefabs/Particles/GrindSpark/[particles]_grind_sparks.tscn::StandardMaterial3D_keio3
+res://SonicAssets/Prefabs/Particles/StepSmoke/[particles]_step_smoke.tscn::ParticleProcessMaterial_3um3i
+res://SonicAssets/Prefabs/Particles/StepSmoke/[particles]_step_smoke.tscn::StandardMaterial3D_8agp8
+res://SonicAssets/Prefabs/Particles/StepSplash/[particles]_step_splash.tscn::ParticleProcessMaterial_hfnjc
+res://SonicAssets/Prefabs/Particles/StepSplash/[particles]_step_splash.tscn::StandardMaterial3D_yuqnd
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_5.tscn::ParticleProcessMaterial_qba1j
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_5.tscn::StandardMaterial3D_qv8be
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_4.tscn::ParticleProcessMaterial_qba1j
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_4.tscn::StandardMaterial3D_a2x8x
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_3.tscn::ParticleProcessMaterial_qba1j
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_3.tscn::StandardMaterial3D_dlj3n
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_2.tscn::ParticleProcessMaterial_qba1j
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_2.tscn::StandardMaterial3D_xv4hy
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_1.tscn::ParticleProcessMaterial_qba1j
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_1.tscn::StandardMaterial3D_bews1
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_0.tscn::ParticleProcessMaterial_qba1j
+res://SonicAssets/Prefabs/Particles/Numbers/[particles] num_0.tscn::StandardMaterial3D_7b6kn
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_df3e1
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_7q5tg
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_wfr1m
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ShaderMaterial_p5w88
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_xfi8d
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::StandardMaterial3D_h45sc
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_xw14s
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::StandardMaterial3D_ed2og
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::ParticleProcessMaterial_vlka6
+res://SonicAssets/Prefabs/Player/player_sonic.tscn::StandardMaterial3D_pohqo
+res://Particles/AnimeSpeedLines/anime_speed_lines_ui.tscn::ShaderMaterial_6jdxc
+res://SonicAssets/Prefabs/Player/Common/player_camera.tscn::ShaderMaterial_wrdia
+res://SonicAssets/Prefabs/Player/Common/subviewportcontainer.tscn::ShaderMaterial_2gmh8
+res://SonicAssets/Prefabs/Player/Common/subviewportcontainer.tscn::CanvasItemMaterial_0odu6
+res://SonicAssets/Prefabs/Player/Common/subviewportcontainer.tscn::ShaderMaterial_v4cul
+res://SonicAssets/Prefabs/Player/Common/subviewportcontainer.tscn::ShaderMaterial_uyn3e
+res://SonicAssets/Prefabs/Player/Common/subviewportcontainer.tscn::ShaderMaterial_l2hb8
+res://Prefabs/Menus/Map/map_minimap.tscn::ShaderMaterial_circle_mask
+res://Misc/Loading/Loading.tscn::ShaderMaterial_u7jng
+res://Misc/Loading/Loading.tscn::ShaderMaterial_gaf5o
+res://Models/Gizmos/StartArrow.blend::StandardMaterial3D_h53ur
+res://SonicAssets/Models/Interactables/goal_ring.blend::StandardMaterial3D_pty83
+res://SonicAssets/Models/Interactables/goal_ring.blend::StandardMaterial3D_5wh80
+res://SonicAssets/Models/Interactables/goal_ring.blend::StandardMaterial3D_jjwcg
+res://SonicAssets/Models/Items/RedRings/textures/cmn_obj_redring_ring.tres
+res://SonicAssets/Models/Items/RedRings/textures/cmn_obj_redring_star.tres
+res://SonicAssets/Models/Items/RedRings/textures/cmn_obj_redring_collected_star.tres
+res://SonicAssets/Models/Items/RedRings/textures/cmn_obj_redring_collected_ring.tres
+res://SonicAssets/Prefabs/Items/[item]_red_ring_1.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_red_ring_1.tscn::StandardMaterial3D_ar65k
+res://SonicAssets/Prefabs/Items/[item]_red_ring_2.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_red_ring_2.tscn::StandardMaterial3D_ar65k
+res://SonicAssets/Prefabs/Items/[item]_red_ring_3.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_red_ring_3.tscn::StandardMaterial3D_ar65k
+res://SonicAssets/Prefabs/Items/[item]_red_ring_4.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_red_ring_4.tscn::StandardMaterial3D_ar65k
+res://SonicAssets/Prefabs/Items/[item]_red_ring_5.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_red_ring_5.tscn::StandardMaterial3D_ar65k
+res://Games/Example game/Levels/Digital Sea/Textures/gridplastic_gray_material.tres
+res://Games/Example game/Levels/Digital Sea/Textures/HexKhakiMaterial.tres
+res://Games/Example game/Levels/Digital Sea/Textures/Grid2Material.tres
+res://Games/Example game/Levels/Digital Sea/Textures/SeparatorMaterial.tres
+res://Games/Example game/Levels/Digital Sea/Textures/BB_Floor2.tres
+res://Games/Example game/Levels/Digital Sea/digital_sea.glb::StandardMaterial3D_acnp4
+res://Games/Example game/Levels/Digital Sea/Textures/gridplastic_material.tres
+res://Games/Example game/Levels/Digital Sea/Textures/DigitalSea1Sky.tres::PanoramaSkyMaterial_qglfp
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::ShaderMaterial_hpp1n
+res://SonicAssets/Models/Interactables/textures/cmn_obj_dashpanel_HD_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_dashpanel_HD_metal.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_dashpanel_HD_belt_uvscroll.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_jumppanel_HD_arrow.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_speed_pad.tscn::ShaderMaterial_1wjyo
+res://Materials/Outline.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_speed_pad.tscn::ShaderMaterial_548tj
+res://SonicAssets/Prefabs/Particles/[particles] dir_launcher_particles.tscn::ParticleProcessMaterial_k5bj6
+res://SonicAssets/Prefabs/Particles/[particles] dir_launcher_particles.tscn::StandardMaterial3D_yvpq0
+res://SonicAssets/Models/Interactables/textures/cmn_obj_widespring_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_widespring_red.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_spring_red_wide.tscn::ShaderMaterial_4dxap
+res://SonicAssets/Prefabs/Interactables/[interactable]_spring_red_wide.tscn::ShaderMaterial_yh81y
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pole_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pole_ems.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pole_guide_base.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_pole.tscn::StandardMaterial3D_2um00
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pole_guide_base_success.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_pole.tscn::StandardMaterial3D_2y6sh
+res://SonicAssets/Models/Interactables/textures/cmn_obj_dashring_HD.tres
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::ParticleProcessMaterial_bty8h
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::StandardMaterial3D_2b5rk
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::ParticleProcessMaterial_jjvtl
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::StandardMaterial3D_7c0fl
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::ParticleProcessMaterial_jqcm2
+res://SonicAssets/Prefabs/Particles/Explosion2/ef_w01_com_flash_yellow_mat.tres
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::ParticleProcessMaterial_bknwx
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::StandardMaterial3D_nbcfk
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::ParticleProcessMaterial_uwnnn
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2.tscn::StandardMaterial3D_j2mxy
+res://SonicAssets/Prefabs/Enemies/[enemy]_spinner.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/[enemy]_spinner.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Enemies/[enemy]_spinner.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/textures/enm_spina_body.tres
+res://SonicAssets/Models/Enemies/textures/enm_spina_metal.tres
+res://SonicAssets/Models/Enemies/textures/enm_spina_eye.tres
+res://SonicAssets/Models/Enemies/textures/enm_spina_ball.tres
+res://SonicAssets/Models/Enemies/textures/enm_spina_light.tres
+res://SonicAssets/Models/Enemies/enemy_spinner_model.tscn::ShaderMaterial_6a56k
+res://SonicAssets/Models/Enemies/enemy_spinner_model.tscn::ShaderMaterial_0w8jb
+res://SonicAssets/Prefabs/Particles/AttackShockwave/[particles] attack_shockwave_particles.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Particles/AttackShockwave/[particles] attack_shockwave_particles.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Particles/AttackShockwave/[particles] attack_shockwave_particles.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/textures/enm_motora_body.tres
+res://SonicAssets/Models/Enemies/textures/enm_motora_metal.tres
+res://SonicAssets/Models/Enemies/textures/enm_motora_lamp.tres
+res://SonicAssets/Models/Enemies/textures/enm_motora_eye.tres
+res://SonicAssets/Models/Enemies/textures/enm_motora_tyre.tres
+res://SonicAssets/Prefabs/Enemies/[enemy]_motobug.tscn::ShaderMaterial_k53bu
+res://SonicAssets/Prefabs/Enemies/[enemy]_motobug.tscn::ShaderMaterial_m6ec5
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::ShaderMaterial_482wa
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_8qh3l
+res://SonicAssets/Models/Interactables/textures/cmn_obj_jumppanel_HD_body01.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_jumppanel_HD_body02.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_jumppanel_HD_shadow.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_jumppanel_HD_belt.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel30.tscn::ShaderMaterial_syr1i
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel30.tscn::ShaderMaterial_0fr8j
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel30.tscn::ShaderMaterial_hmuhi
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel30.tscn::ShaderMaterial_7q16t
+res://Prefabs/Interactables/[interactable]_grind_rail.tscn::StandardMaterial3D_fek80
+res://Prefabs/Interactables/[interactable]_grind_rail.tscn::StandardMaterial3D_qbxhl
+res://SonicAssets/Models/Interactables/textures/cmn_obj_spring_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_spring_red.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_spring_red.tscn::ShaderMaterial_xngud
+res://SonicAssets/Prefabs/Interactables/[interactable]_spring_red.tscn::ShaderMaterial_sxh53
+res://SonicAssets/Models/Interactables/GiantSpring.glb::StandardMaterial3D_dk0lq
+res://SonicAssets/Models/Interactables/GiantSpring.glb::StandardMaterial3D_wb7x1
+res://SonicAssets/Prefabs/Interactables/[interactable]_giant_spring.tscn::ShaderMaterial_2xfj3
+res://SonicAssets/Prefabs/Interactables/[interactable]_giant_spring.tscn::ShaderMaterial_lxhy3
+res://SonicAssets/Prefabs/Interactables/[interactable]_giant_spring.tscn::ShaderMaterial_ydf61
+res://SonicAssets/Prefabs/Interactables/[interactable]_pulley_path.tscn::StandardMaterial3D_26ldo
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pulley_HD_pulley.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pulley_HD_handle.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pulley_HD_pstand.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_pulley_HD_lignt.tres
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_rxh5v
+res://Materials/WaterBubbleMaterial.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_water_bubble_spawner.tscn::ParticleProcessMaterial_atvma
+res://SonicAssets/Models/Items/SpecialStageRing/SpecialStageRing.blend::StandardMaterial3D_0marf
+res://SonicAssets/Models/Items/SpecialStageRing/SpecialStageRing.blend::StandardMaterial3D_cc7nt
+res://SonicAssets/Models/Interactables/checkpoint_l.blend::StandardMaterial3D_kx6jp
+res://SonicAssets/Models/Interactables/checkpoint_l.blend::StandardMaterial3D_t6pc1
+res://SonicAssets/Models/Interactables/checkpoint_l.blend::StandardMaterial3D_4dnnk
+res://SonicAssets/Prefabs/Interactables/[interactable]_checkpoint_3d.tscn::StandardMaterial3D_qq450
+res://SonicAssets/Models/Interactables/checkpoint_r.blend::StandardMaterial3D_h0h6m
+res://SonicAssets/Models/Interactables/checkpoint_r.blend::StandardMaterial3D_yfacw
+res://SonicAssets/Models/Interactables/checkpoint_r.blend::StandardMaterial3D_go8yn
+res://SonicAssets/Prefabs/Interactables/[interactable]_checkpoint_3d.tscn::StandardMaterial3D_tn88a
+res://SonicAssets/Prefabs/Interactables/[interactable]_checkpoint_3d.tscn::StandardMaterial3D_ni5wh
+res://SonicAssets/Prefabs/Interactables/[interactable]_checkpoint_3d.tscn::StandardMaterial3D_htdk8
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_seiqs
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_lhfr1
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_6yxfp
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_xgjjs
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_vgmyf
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct1.tscn::StandardMaterial3D_w3htw
+res://SonicAssets/Prefabs/Enemies/[enemy]_clucker.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/[enemy]_clucker.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Enemies/[enemy]_clucker.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/textures/enm_kokeko_body.tres
+res://SonicAssets/Models/Enemies/textures/enm_kokeko_metal.tres
+res://SonicAssets/Models/Enemies/textures/enm_kokeko_main.tres
+res://SonicAssets/Models/Enemies/textures/enm_kokeko_eye_l.tres
+res://SonicAssets/Models/Enemies/textures/enm_kokeko_eye_r.tres
+res://Prefabs/EnemyUtils/bullet_hell_shooter.tscn::StandardMaterial3D_7140o
+res://SonicAssets/Prefabs/Interactables/Obstacles/EnemyAmmo/[obstacle]_clucker_bullet.tscn::StandardMaterial3D_cr2ab
+res://SonicAssets/Models/Interactables/textures/cmn_obj_c_itembox_HD_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_c_itembox_HD_const.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_c_itembox_line.tres
+res://SonicAssets/Prefabs/Particles/[particles]_item_box_destroy_smoke.tscn::ParticleProcessMaterial_3um3i
+res://SonicAssets/Prefabs/Particles/[particles]_item_box_destroy_smoke.tscn::StandardMaterial3D_8agp8
+res://Generated/ShaderPrecompile/Materials/material_ab74178fb573ca0e.tres
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct2.tscn::ShaderMaterial_hpp1n
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct2.tscn::ShaderMaterial_482wa
+res://Games/Example game/Levels/Digital Sea/DigitalSeaAct2.tscn::StandardMaterial3D_eckjl
+res://Generated/ShaderPrecompile/Materials/material_1cc82dc415ced74b.tres
+res://Generated/ShaderPrecompile/Materials/material_21d9bbd8d065ec56.tres
+res://Generated/ShaderPrecompile/Materials/material_b53a720c80684c26.tres
+res://Generated/ShaderPrecompile/Materials/material_a5cdb6e329ed812f.tres
+res://Generated/ShaderPrecompile/Materials/material_e1c0fc97e44ce4af.tres
+res://SonicAssets/Prefabs/Items/[item]_skateboard_blue_star.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_skateboard_blue_star.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Models/Vehicles/Blue Star/gear_sonic.tres
+res://SonicAssets/Models/Vehicles/Blue Star/gear_Back_light.tres
+res://SonicAssets/Models/Vehicles/Blue Star/gear_sonic_light.tres
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/textures/enm_eggpawn_body_gunmetal.tres
+res://SonicAssets/Models/Enemies/textures/enm_eggpawn_body_plastic.tres
+res://SonicAssets/Models/Enemies/textures/enm_eggpawn_eye.tres
+res://SonicAssets/Models/Enemies/textures/enm_eggpawn_teeth.tres
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ShaderMaterial_s43f4
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ShaderMaterial_ya3wi
+res://SonicAssets/Models/Enemies/EggPawnItems/textures/enm_eggpawn_weapon.tres
+res://SonicAssets/Models/Enemies/EggPawnItems/textures/enm_eggpawn_gun_light.tres
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ShaderMaterial_eoxd4
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ParticleProcessMaterial_8hxqw
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::StandardMaterial3D_85tq6
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::ParticleProcessMaterial_x0rn0
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_pawn_gun.tscn::StandardMaterial3D_1qv52
+res://SonicAssets/Prefabs/Interactables/Obstacles/EnemyAmmo/[obstacle]_egg_pawn_bullet.tscn::StandardMaterial3D_cbqua
+res://Generated/ShaderPrecompile/Materials/material_0a9ad90e07dac41c.tres
+res://Generated/ShaderPrecompile/Materials/material_15f5d24c145ce4fa.tres
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_chaser.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_chaser.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Enemies/[enemy]_egg_chaser.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/textures/M_EggChaser_Body_L_Inst.tres
+res://SonicAssets/Models/Enemies/textures/M_EggChaser_Glass_Inst.tres
+res://SonicAssets/Prefabs/Interactables/Obstacles/Laser/[interactable]_laser.tscn::StandardMaterial3D_vdtn6
+res://SonicAssets/Prefabs/Interactables/Obstacles/Laser/[interactable]_laser.tscn::StandardMaterial3D_tvrmd
+res://SonicAssets/Prefabs/Interactables/Obstacles/Laser/[interactable]_laser.tscn::ParticleProcessMaterial_d1n78
+res://SonicAssets/Prefabs/Interactables/Obstacles/Laser/[interactable]_laser.tscn::StandardMaterial3D_4qcy6
+res://Games/Example game/Levels/Digital Sea/Textures/DigitalSeaB1Sky.tres::PanoramaSkyMaterial_hmt68
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::ShaderMaterial_hpp1n
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_tc8h1
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_ptufk
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_j72yv
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_g7tsc
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_w2gbs
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_3arpl
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_ql723
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_r07uq
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_vx6bw
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_b1ype
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_6uxb0
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_p2sos
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_itfeu
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_atoha
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_5ufhd
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_g2ptv
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_r7cqr
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_3ud3p
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_4hgo2
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_k34hy
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_an02o
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_ig8uh
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_o6ly3
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_yxxlc
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_tffsn
+res://SonicAssets/Models/Eggman/Eggman.glb::StandardMaterial3D_4dd8t
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_8f15h
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_5bcwm
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_6bpmb
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_ts4ng
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_gmhf0
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_mqtch
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_fkl20
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_vnf7j
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_nwjq1
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_684ww
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_w278h
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_hu8xl
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_a0kl0
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_bn7l7
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_yhh7g
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_guroh
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_yp1xw
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_rb3i4
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_r758b
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_oc84p
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_ymbq1
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_l15cd
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_bfgks
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_m7mov
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_fkm72
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_nvjr7
+res://SonicAssets/Models/Eggman/EggMobile.glb::StandardMaterial3D_vkfx1
+res://SonicAssets/Models/Eggman/EggMobile.glb::StandardMaterial3D_oocdf
+res://SonicAssets/Models/Eggman/EggMobile.glb::StandardMaterial3D_qsnur
+res://SonicAssets/Models/Eggman/EggMobile.glb::StandardMaterial3D_6a4o3
+res://SonicAssets/Models/Eggman/EggMobile.glb::StandardMaterial3D_wfjor
+res://SonicAssets/Models/Eggman/EggMobile.glb::StandardMaterial3D_ltdx8
+res://SonicAssets/Models/Eggman/Eggman.tscn::ShaderMaterial_71spi
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::ParticleProcessMaterial_3jqaf
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::StandardMaterial3D_4xoaw
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::StandardMaterial3D_ywaqt
+res://SonicAssets/Models/Interactables/textures/cmn_obj_damagepanel_HD.tres
+res://SonicAssets/Prefabs/Interactables/Obstacles/[obstacle]_flamethrower.tscn::ParticleProcessMaterial_jhc7e
+res://SonicAssets/Prefabs/Interactables/Obstacles/[obstacle]_flamethrower.tscn::StandardMaterial3D_csrvs
+res://Prefabs/Triggers/[trigger]2d_path_trigger.tscn::StandardMaterial3D_qbxhl
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::ParticleProcessMaterial_xfbkd
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::StandardMaterial3D_kt4xs
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::ShaderMaterial_482wa
+res://Games/Example game/Levels/Digital Sea/DigitalSeaActB1.tscn::StandardMaterial3D_2f0eo
+res://Games/Example game/Levels/Digital Sea/Textures/BB_Floor.tres
+res://Games/Example game/Levels/Digital Sea/Textures/BB_Main.tres
+res://Generated/ShaderPrecompile/Materials/material_2e08afbb5dc45e12.tres
+res://Games/Example game/Levels/Digital Sea/Textures/DigitalSea1SkyMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_fef89bd502a33341.tres
+res://Games/Example game/Levels/Digital Sea/Textures/DigitalSea2SkyMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_cf65aeb5251313f5.tres
+res://Games/Example game/Levels/Digital Sea/Textures/DigitalSeaB1SkyMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_7375903ee46bbfb7.tres
+res://Generated/ShaderPrecompile/Materials/material_bdcf6f0882507b6c.tres
+res://Games/Example game/Levels/DiscoHill/DiscoHill.tscn::ShaderMaterial_gpil4
+res://Games/Example game/Levels/DiscoHill/Textures/NoiseGrid.tres
+res://Games/Example game/Levels/DiscoHill/Textures/Borders.tres
+res://Games/Example game/Levels/DiscoHill/Textures/LightStripe.tres
+res://Games/Example game/Levels/DiscoHill/Textures/Road.tres
+res://Games/Example game/Levels/DiscoHill/Textures/Walls.tres
+res://Games/Example game/Levels/DiscoHill/Textures/PinkLight.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel15.tscn::ShaderMaterial_xh3nu
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel15.tscn::ShaderMaterial_hmqrw
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel15.tscn::ShaderMaterial_of6bh
+res://SonicAssets/Prefabs/Interactables/[interactable]_jump_panel15.tscn::ShaderMaterial_6yfgo
+res://Games/Example game/Levels/DiscoHill/Textures/DiscoHillCloudMaterial.tres
+res://Games/Example game/Levels/DiscoHill/DiscoHill.tscn::ShaderMaterial_y1gjk
+res://SonicAssets/Prefabs/Enemies/[enemy]_nebula.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/[enemy]_nebula.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Enemies/[enemy]_nebula.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/textures/enm_potos01_body.tres
+res://SonicAssets/Models/Enemies/textures/enm_potos01_light.tres
+res://SonicAssets/Models/Enemies/textures/enm_potos01_eye.tres
+res://SonicAssets/Models/Enemies/textures/enm_potos01_glass.tres
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::ParticleProcessMaterial_bty8h
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::StandardMaterial3D_2b5rk
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::ParticleProcessMaterial_jjvtl
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::StandardMaterial3D_7c0fl
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::ParticleProcessMaterial_jqcm2
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::ParticleProcessMaterial_bknwx
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::StandardMaterial3D_nbcfk
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::ParticleProcessMaterial_uwnnn
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging.tscn::StandardMaterial3D_j2mxy
+res://Games/Example game/Levels/DiscoHill/Models/Arrow.blend::StandardMaterial3D_w01v5
+res://Games/Example game/Levels/DiscoHill/Models/Arrow.blend::StandardMaterial3D_hkvf4
+res://Games/Example game/Levels/DiscoHill/Models/GetDashy.blend::StandardMaterial3D_7jcl8
+res://Games/Example game/Levels/DiscoHill/Models/GetDashy.blend::StandardMaterial3D_tfsbw
+res://Games/Example game/Levels/DiscoHill/Models/GetRolly.blend::StandardMaterial3D_uq3kp
+res://Games/Example game/Levels/DiscoHill/Models/GetRolly.blend::StandardMaterial3D_jrdqu
+res://Prefabs/Interactables/[interactable]_autorun_path.tscn::StandardMaterial3D_qbxhl
+res://Prefabs/Interactables/[interactable]_autorun_path.tscn::StandardMaterial3D_xyxik
+res://Generated/ShaderPrecompile/Materials/material_3bcbd1036718e156.tres
+res://Generated/ShaderPrecompile/Materials/material_2ee3bfbfedfd3106.tres
+res://Generated/ShaderPrecompile/Materials/material_7da7412451ee1ec7.tres
+res://Games/Example game/Levels/DiscoHill/DiscoHill2.tscn::ShaderMaterial_d3hvj
+res://Generated/ShaderPrecompile/Materials/material_1ef3c65b22d42223.tres
+res://Generated/ShaderPrecompile/Materials/material_22ecaa94cf43801c.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_light.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_arrow.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_grindbooster_arrow_uvscroll.tres
+res://Generated/ShaderPrecompile/Materials/material_1f572a4b18b5ce18.tres
+res://Generated/ShaderPrecompile/Materials/material_26d4951e6d82675f.tres
+res://Generated/ShaderPrecompile/Materials/material_39702a3e926458fa.tres
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::StandardMaterial3D_iprt8
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_h7g7d
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_c14g7
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_fi85x
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_na4bk
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_ity6w
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_8g3qi
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_dtcsi
+res://SonicAssets/Models/Enemies/EnemyCopSpeeder.blend::StandardMaterial3D_itxfy
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ShaderMaterial_f7lrs
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ShaderMaterial_kusv0
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ShaderMaterial_hrl2s
+res://SonicAssets/Prefabs/Enemies/[enemy]_cop_speeder.tscn::ShaderMaterial_dbns2
+res://SonicAssets/Models/Interactables/textures/pointmarker_metal2.tres
+res://SonicAssets/Models/Interactables/textures/pointmarker_metal.tres
+res://SonicAssets/Models/Interactables/textures/pointmarker_ball.tres
+res://Generated/ShaderPrecompile/Materials/material_8f7205516758c4e0.tres
+res://Games/Example game/Levels/DiscoHill/Textures/DiscoHillB1MobileSky.tres::PanoramaSkyMaterial_qeo8w
+res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::ShaderMaterial_d3hvj
+res://Games/Example game/Levels/DiscoHill/Models/DiscoHillB1.blend::StandardMaterial3D_eknmp
+res://Games/Example game/Levels/DiscoHill/Models/DiscoHillB1.blend::StandardMaterial3D_pbyir
+res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::StandardMaterial3D_116e7
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_vrxwv
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_sccfc
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_7b4yf
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_o5t3m
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/DiscDrive.blend::StandardMaterial3D_2alpa
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/Disc.blend::StandardMaterial3D_luy1f
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/Disc.blend::StandardMaterial3D_xyhpk
+res://Games/Example game/Levels/DiscoHill/Models/Egg Nero/Disc.blend::StandardMaterial3D_pnubr
+res://SonicAssets/Prefabs/Enemies/Bosses/Egg Nero/egg nero disc fire.tscn::ParticleProcessMaterial_uen4r
+res://SonicAssets/Prefabs/Enemies/Bosses/Egg Nero/egg nero disc fire.tscn::StandardMaterial3D_2pfrs
+res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::ParticleProcessMaterial_cow46
+res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::StandardMaterial3D_iprt8
+res://Games/Example game/Levels/DiscoHill/DiscoHillB1.tscn::StandardMaterial3D_12xi3
+res://SonicAssets/Prefabs/Items/[item]_ring10.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_ring10.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Models/Items/Rings10/textures/cmn_obj_superring_HD_ring.tres
+res://SonicAssets/Models/Items/Rings10/textures/cmn_obj_superring_HD_number.tres
+res://Generated/ShaderPrecompile/Materials/material_5399f206d31cab44.tres
+res://Generated/ShaderPrecompile/Materials/material_6838b0febec0a1e1.tres
+res://Generated/ShaderPrecompile/Materials/material_2eaf346e12e37fda.tres
+res://Games/Example game/Levels/DiscoHill/Misc/DiscoHill1sky.tres
+res://Games/Example game/Levels/DiscoHill/Textures/DiscoBall.tres
+res://Generated/ShaderPrecompile/Materials/material_ef65e23d29e687ab.tres
+res://Games/Example game/Levels/DiscoHill/Textures/DiscoHill1MobileSkyMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_f1d8b67a90563427.tres
+res://Games/Example game/Levels/DiscoHill/Textures/DiscoHill2MobileSkyMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_bfeab5e9bd8533cc.tres
+res://Games/Example game/Levels/DiscoHill/Textures/DiscoHillB1MobileSkyMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_a8eeba7e1f4cef48.tres
+res://Games/Example game/Levels/DiscoHill/Textures/GridGround.tres
+res://Games/Example game/Levels/DiscoHill/Textures/Hills.tres
+res://Games/Example game/Levels/DiscoHill/Textures/Material.001.tres
+res://Games/Example game/Levels/DiscoHill/Textures/Pit.tres
+res://Games/Example game/Levels/DiscoHill/Textures/WindowLights.tres
+res://Generated/ShaderPrecompile/Materials/material_93d47c86d135a338.tres
+res://Games/Example game/Levels/Finale/WFB1.tscn::PanoramaSkyMaterial_potea
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate01.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate04.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate03.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate02.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate05.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate06.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate07.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_eseye01.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_esnose01.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate11.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate09.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate08.tres
+res://SonicAssets/Stages/Death Egg/Models/ssz_metal_ym2_mplate10.tres
+res://Generated/ShaderPrecompile/Materials/material_a2a37ddc3d94945e.tres
+res://Generated/ShaderPrecompile/Materials/material_610b8774b79373ba.tres
+res://Generated/ShaderPrecompile/Materials/material_ec8a1f84ce0c2673.tres
+res://Generated/ShaderPrecompile/Materials/material_da6f534f2ddd5bb3.tres
+res://Generated/ShaderPrecompile/Materials/material_da21c9cc4918efc4.tres
+res://Generated/ShaderPrecompile/Materials/material_6f20be8011898d53.tres
+res://Generated/ShaderPrecompile/Materials/material_7e9f80089fd8f6d3.tres
+res://Generated/ShaderPrecompile/Materials/material_65556b04160607cb.tres
+res://Generated/ShaderPrecompile/Materials/material_b9c4189f4f1c2142.tres
+res://Generated/ShaderPrecompile/Materials/material_b6a6b5b48edc7daa.tres
+res://Generated/ShaderPrecompile/Materials/material_ce650678a22ac4bc.tres
+res://Generated/ShaderPrecompile/Materials/material_0196ae7acd7f739d.tres
+res://Generated/ShaderPrecompile/Materials/material_4cfa379116dbf310.tres
+res://Generated/ShaderPrecompile/Materials/material_3c7fababfb3f0a79.tres
+res://Generated/ShaderPrecompile/Materials/material_0fa0b84e31c9fd38.tres
+res://Generated/ShaderPrecompile/Materials/material_0abc7c162ed82671.tres
+res://Generated/ShaderPrecompile/Materials/material_4150f89188073219.tres
+res://Generated/ShaderPrecompile/Materials/material_14b4d00fbc733c35.tres
+res://Generated/ShaderPrecompile/Materials/material_2541023429e21f6e.tres
+res://Generated/ShaderPrecompile/Materials/material_267c46d483f3d76e.tres
+res://Generated/ShaderPrecompile/Materials/material_864f0ec4d847abf0.tres
+res://Generated/ShaderPrecompile/Materials/material_1ef224c0e850cb08.tres
+res://Generated/ShaderPrecompile/Materials/material_bfa259593bcd0b19.tres
+res://Games/Example game/Levels/Finale/WFB1.tscn::ParticleProcessMaterial_5nwc4
+res://Games/Example game/Levels/Finale/WFB1.tscn::StandardMaterial3D_2b5rk
+res://Games/Example game/Levels/Finale/WFB1.tscn::ParticleProcessMaterial_t0rgg
+res://Games/Example game/Levels/Finale/WFB1.tscn::StandardMaterial3D_7c0fl
+res://Games/Example game/Levels/Finale/WFB1.tscn::ParticleProcessMaterial_dcuog
+res://Games/Example game/Levels/Finale/WFB1.tscn::ParticleProcessMaterial_8hxbp
+res://Games/Example game/Levels/Finale/WFB1.tscn::StandardMaterial3D_nbcfk
+res://Games/Example game/Levels/Finale/WFB1.tscn::ParticleProcessMaterial_m4or1
+res://Games/Example game/Levels/Finale/WFB1.tscn::StandardMaterial3D_j2mxy
+res://SonicAssets/Stages/Death Egg/Models/sea.005.tres
+res://SonicAssets/Stages/Death Egg/Models/lava.005.tres
+res://SonicAssets/Stages/Death Egg/Models/mat_earth2.005.tres
+res://SonicAssets/Stages/Death Egg/Models/mat_earth1.005.tres
+res://SonicAssets/Stages/Death Egg/Models/cloud3_Shadow.005.tres
+res://SonicAssets/Stages/Death Egg/Models/cloud.005.tres
+res://SonicAssets/Stages/Death Egg/Models/cloud2.005.tres
+res://SonicAssets/Prefabs/Interactables/Meteor/MeteorMaterial.tres
+res://SonicAssets/Prefabs/Interactables/Meteor/MeteorGoldMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_69d92a396f92814a.tres
+res://Generated/ShaderPrecompile/Materials/material_602ddfe926694fc4.tres
+res://Games/Example game/Levels/Hub/Grass/GrassShaderMaterial.tres
+res://Generated/ShaderPrecompile/Materials/material_d1cd1cf8f650e5cb.tres
+res://Generated/ShaderPrecompile/Materials/material_d2894d8dc12b2aef.tres
+res://Generated/ShaderPrecompile/Materials/material_f3f660f2dc74679e.tres
+res://Generated/ShaderPrecompile/Materials/material_2088509782c30133.tres
+res://Generated/ShaderPrecompile/Materials/material_8feef8317d66b8c6.tres
+res://Generated/ShaderPrecompile/Materials/material_b2df68f9dbb993b2.tres
+res://Generated/ShaderPrecompile/Materials/material_ad6e93b1bbca8348.tres
+res://Games/Example game/Levels/Hub/textures/BorderRects.tres
+res://Games/Example game/Levels/Hub/textures/Grass.tres
+res://Generated/ShaderPrecompile/Materials/material_f2b9c570627d0358.tres
+res://Games/Example game/Levels/Hub/textures/HubMobileSkyMaterial.tres
+res://Games/Example game/Levels/Hub/textures/Ring2.tres
+res://Games/Example game/Levels/Hub/textures/Ring3.tres
+res://Generated/ShaderPrecompile/Materials/material_4231e004e74a3f8d.tres
+res://Generated/ShaderPrecompile/Materials/material_d2c31d7723b95860.tres
+res://Generated/ShaderPrecompile/Materials/material_a96f38c480cc7a87.tres
+res://Games/Example game/Levels/TestLevel/Materials/Edges.tres
+res://Games/Example game/Levels/TestLevel/Materials/Flat.tres
+res://Games/Example game/Levels/TestLevel/Materials/Floor.tres
+res://Games/Example game/Levels/TestLevel/Materials/Nowalk.tres
+res://Games/Example game/Levels/TestLevel/Materials/Numbers.tres
+res://Games/Example game/Levels/TestLevel/Materials/Transparent.tres
+res://Games/Example game/Levels/TestLevel/Materials/Walls.tres
+res://Games/Example game/Levels/TestLevel/TestStage.tscn::ProceduralSkyMaterial_4wo0b
+res://Generated/ShaderPrecompile/Materials/material_fd4a4d437c04ee86.tres
+res://Generated/ShaderPrecompile/Materials/material_a0b94db57129af33.tres
+res://Generated/ShaderPrecompile/Materials/material_59376ffbd32cb666.tres
+res://Games/Example game/Levels/TestLevel/TestStage.tscn::ShaderMaterial_utfrw
+res://Generated/ShaderPrecompile/Materials/material_f20f560fa2acc61e.tres
+res://Generated/ShaderPrecompile/Materials/material_2daa49d3fd41b367.tres
+res://Generated/ShaderPrecompile/Materials/material_341e4cc06bc59662.tres
+res://Generated/ShaderPrecompile/Materials/material_56f2e6da8c79f1c8.tres
+res://SonicAssets/Prefabs/Enemies/Bosses/[boss_arena] boss_egg_flamethrower.tscn::ParticleProcessMaterial_ols1o
+res://SonicAssets/Prefabs/Enemies/Bosses/[boss_arena] boss_egg_flamethrower.tscn::StandardMaterial3D_4xoaw
+res://SonicAssets/Prefabs/Enemies/Bosses/[boss_arena] boss_egg_flamethrower.tscn::StandardMaterial3D_ywaqt
+res://Games/Example game/Levels/TestLevel/TestStage.tscn::StandardMaterial3D_26ldo
+res://Generated/ShaderPrecompile/Materials/material_822f16dfd5496e4c.tres
+res://Generated/ShaderPrecompile/Materials/material_c35a319c3c44419a.tres
+res://Generated/ShaderPrecompile/Materials/material_8fe8d427f203cac4.tres
+res://Generated/ShaderPrecompile/Materials/material_76ebfa439a5e5d79.tres
+res://Generated/ShaderPrecompile/Materials/material_a1f30a358b0dd7e0.tres
+res://Generated/ShaderPrecompile/Materials/material_495137e43c1efaba.tres
+res://Generated/ShaderPrecompile/Materials/material_169e5c808fb4409d.tres
+res://Generated/ShaderPrecompile/Materials/material_a8cfa96de457a52e.tres
+res://Generated/ShaderPrecompile/Materials/material_38f4651945a496f9.tres
+res://Generated/ShaderPrecompile/Materials/material_244405da334aa375.tres
+res://Generated/ShaderPrecompile/Materials/material_a3c70f678622f61a.tres
+res://SonicAssets/Models/Items/ChaosEmeralds/event_rock_km_emeraldw01_ref.tres
+res://SonicAssets/Models/Items/ChaosEmeralds/event_rock_km_emeraldw_dif.tres
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_red.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_red.tscn::StandardMaterial3D_e1gtn
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_red.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_red.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_blue.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_blue.tscn::StandardMaterial3D_vsyvi
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_blue.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_blue.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_yellow.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_yellow.tscn::StandardMaterial3D_vevrr
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_yellow.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_yellow.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_green.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_green.tscn::StandardMaterial3D_0y784
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_green.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_green.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_gray.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_gray.tscn::StandardMaterial3D_et68y
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_gray.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_gray.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_cyan.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_cyan.tscn::StandardMaterial3D_pmj60
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_cyan.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_cyan.tscn::StandardMaterial3D_xe6we
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_magenta.tscn::StandardMaterial3D_jm62x
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_magenta.tscn::StandardMaterial3D_pgmdu
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_magenta.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[item]_chaosemerald_magenta.tscn::StandardMaterial3D_xe6we
+res://Materials/Water.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_transport_pipe.tscn::StandardMaterial3D_8exno
+res://SonicAssets/Stages/TestStage/test_stage_tutorial.tscn::StandardMaterial3D_llkr6
+res://SonicAssets/Stages/TestStage/test_stage_tutorial.tscn::StandardMaterial3D_b020n
+res://SonicAssets/Prefabs/Particles/BalloonPop/[particles]_balloon_pop.tscn::ParticleProcessMaterial_f2nb7
+res://SonicAssets/Prefabs/Particles/BalloonPop/[particles]_balloon_pop.tscn::StandardMaterial3D_wt26b
+res://SonicAssets/Models/Interactables/textures/cmn_obj_balloon02_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_balloon02_light.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_balloon02_balloon.tres
+res://SonicAssets/Prefabs/Interactables/[interactable]_balloon.tscn::StandardMaterial3D_5dx12
+res://SonicAssets/Models/Items/Heart/Heart.glb::StandardMaterial3D_w6aw4
+res://SonicAssets/Models/Items/Heart/Heart.glb::StandardMaterial3D_sfg0u
+res://SonicAssets/Prefabs/Items/[globalitem]_heart.tscn::ShaderMaterial_ff037
+res://SonicAssets/Prefabs/Items/[globalitem]_heart.tscn::ParticleProcessMaterial_bsup1
+res://SonicAssets/Prefabs/Items/[globalitem]_heart.tscn::StandardMaterial3D_xe6we
+res://Games/Example game/Levels/TestLevel/TestStage.tscn::StandardMaterial3D_482wa
+res://SonicAssets/Models/Interactables/textures/wjblock_frame.tres
+res://SonicAssets/Models/Interactables/textures/wjblock_arrow.tres
+res://SonicAssets/Models/Interactables/textures/wjblock_panel.tres
+res://Generated/ShaderPrecompile/Materials/material_6251d0d677a2801a.tres
+res://Generated/ShaderPrecompile/Materials/material_bb9e7dc74efb901f.tres
+res://Misc/Loading/LoadingGridMaterial.tres
+res://Misc/Loading/LoadingGridMaterial2.tres
+res://Generated/ShaderPrecompile/Materials/material_7a46b1574a293bc1.tres
+res://Generated/ShaderPrecompile/Materials/material_8f5b7d13a2003ce9.tres
+res://Generated/ShaderPrecompile/Materials/material_425713b6b3289d68.tres
+res://Generated/ShaderPrecompile/Materials/material_c169984d3c9ca54e.tres
+res://Generated/ShaderPrecompile/Materials/material_06f8d846cc26a4c5.tres
+res://Generated/ShaderPrecompile/Materials/material_b4c9b5b799d76629.tres
+res://Generated/ShaderPrecompile/Materials/material_e928fc8860c8ef6d.tres
+res://Generated/ShaderPrecompile/Materials/material_beb0f5b8d91c539f.tres
+res://Generated/ShaderPrecompile/Materials/material_0d20da8ad14dc176.tres
+res://Generated/ShaderPrecompile/Materials/material_db9055328dc6848c.tres
+res://Generated/ShaderPrecompile/Materials/material_7969c90c6d6b851e.tres
+res://Generated/ShaderPrecompile/Materials/material_bb85f5cfd718975c.tres
+res://Generated/ShaderPrecompile/Materials/material_df0de4735bb5e98a.tres
+res://Generated/ShaderPrecompile/Materials/material_c7793c1f664283a3.tres
+res://Generated/ShaderPrecompile/Materials/material_35609f9f11aa6cf7.tres
+res://Generated/ShaderPrecompile/Materials/material_9f9d17eccc8cba36.tres
+res://Generated/ShaderPrecompile/Materials/material_d7e047463e03ddde.tres
+res://Generated/ShaderPrecompile/Materials/material_8c449d1faa39dd5f.tres
+res://Generated/ShaderPrecompile/Materials/material_8b8924491dbc8922.tres
+res://Generated/ShaderPrecompile/Materials/material_d109f5a0461b18d4.tres
+res://Generated/ShaderPrecompile/Materials/material_ee840315c0090901.tres
+res://Generated/ShaderPrecompile/Materials/material_4deffd7767c9d57f.tres
+res://Generated/ShaderPrecompile/Materials/material_294fdeb497d0aa2b.tres
+res://Generated/ShaderPrecompile/Materials/material_7785eee475052549.tres
+res://Generated/ShaderPrecompile/Materials/material_2d3e081e9f474bfe.tres
+res://Generated/ShaderPrecompile/Materials/material_3ba916cbee3dbae0.tres
+res://Generated/ShaderPrecompile/Materials/material_d3cc1329bfe99b8d.tres
+res://Generated/ShaderPrecompile/Materials/material_f5f66648c2d8a2e4.tres
+res://Generated/ShaderPrecompile/Materials/material_cd4e0e67f7372072.tres
+res://Generated/ShaderPrecompile/Materials/material_07af8cd2834ec6d5.tres
+res://Generated/ShaderPrecompile/Materials/material_b4a61e73d1686e11.tres
+res://Generated/ShaderPrecompile/Materials/material_077fd4c697b520cd.tres
+res://Generated/ShaderPrecompile/Materials/material_a1ce8db09060045a.tres
+res://Generated/ShaderPrecompile/Materials/material_01e2f8aa15c9725e.tres
+res://Generated/ShaderPrecompile/Materials/material_2bf43a3d7b70e338.tres
+res://Generated/ShaderPrecompile/Materials/material_591075fe63f283e0.tres
+res://Generated/ShaderPrecompile/Materials/material_fc6f2326fded3fd1.tres
+res://Generated/ShaderPrecompile/Materials/material_2d88cd6ab943352b.tres
+res://Generated/ShaderPrecompile/Materials/material_0dd502b1922de654.tres
+res://Generated/ShaderPrecompile/Materials/material_9bbaf39cf2b10893.tres
+res://Generated/ShaderPrecompile/Materials/material_5b1b376063fdaa25.tres
+res://Generated/ShaderPrecompile/Materials/material_7aecbbed063d9040.tres
+res://Generated/ShaderPrecompile/Materials/material_bff232ea86771574.tres
+res://Generated/ShaderPrecompile/Materials/material_0fee65ef5c8ee550.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_dashpanel_HD_arrow.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_dashpanel_HD_belt.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_thorn_HD.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_thorngrind_HD_body.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_thorngrind_HD_stick.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_thorngrind_HD_thorn.tres
+res://SonicAssets/Models/Interactables/textures/cmn_obj_thornpanel_HD.tres
+res://SonicAssets/Models/Interactables/textures/m6_build_km1_004.tres
+res://SonicAssets/Models/Interactables/textures/m6_build_km1_008.tres
+res://SonicAssets/Models/Interactables/textures/m6_build_km1_010.tres
+res://SonicAssets/Models/Interactables/textures/m6_glass_km1_004.tres
+res://SonicAssets/Models/Interactables/textures/m6_mecha01_fy1.tres
+res://SonicAssets/Models/Interactables/textures/m6_mecha_tn1_007.tres
+res://SonicAssets/Models/Interactables/textures/m6_metal_km1_001.tres
+res://SonicAssets/Models/Interactables/textures/m6_road01_fy1.tres
+res://SonicAssets/Models/Interactables/textures/m6_road05_fy1.tres
+res://SonicAssets/Models/Interactables/textures/m6_road06_fy1.tres
+res://SonicAssets/Models/Interactables/textures/m6_wall_km1_002.tres
+res://Generated/ShaderPrecompile/Materials/material_c4c8abf0443157c6.tres
+res://Generated/ShaderPrecompile/Materials/material_a44674838e477661.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_ball_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_chestfur_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_eye_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_fur.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_fur_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_handparts_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_mouth_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/UekawaShader/chr_shadow_ring_uekawa.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_ball.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_ball_super.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_eyeL.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_eyeR.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur01.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur01_super.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur02.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur02_super.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur03.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur03_super.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_fur_super.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_handparts.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_mouth.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_parts.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_ring.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_shoes.tres
+res://SonicAssets/Models/Shadow/textures/chr_shadow_skin.tres
+res://SonicAssets/Models/Sonic/materials/ctp_cmn_shoes_038_main.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_body.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_cloth.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_eyeL.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_eyeR.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_mouth.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_nose.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_shoes_belt.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_shoes_red.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_shoes_ring.tres
+res://SonicAssets/Models/Sonic/materials/sonic_gm_shoes_sa2.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_body.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_cloth.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_eyeL.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_eyeR.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_head.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_mouth.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_nose.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_shoes_belt.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_shoes_red.tres
+res://SonicAssets/Models/Sonic/materials/super_sonic_gm_shoes_ring.tres
+res://Generated/ShaderPrecompile/Materials/material_81c5da59d99121b7.tres
+res://Generated/ShaderPrecompile/Materials/material_5e3c093324f946bc.tres
+res://Generated/ShaderPrecompile/Materials/material_2fdf8fe61e6c875a.tres
+res://Generated/ShaderPrecompile/Materials/material_595ca5cf3206ca30.tres
+res://Generated/ShaderPrecompile/Materials/material_e587caae5068df1d.tres
+res://Generated/ShaderPrecompile/Materials/material_e7317e34fa82b85d.tres
+res://Generated/ShaderPrecompile/Materials/material_984c1c20da3627ea.tres
+res://SonicAssets/Models/Tails/Textures/Uekawa/chr_tailsP_body.tres
+res://SonicAssets/Models/Tails/Textures/Uekawa/chr_tailsP_cloth.tres
+res://SonicAssets/Models/Tails/Textures/Uekawa/chr_tailsP_eye.tres
+res://SonicAssets/Models/Tails/Textures/chr_tailsP_body.tres
+res://SonicAssets/Models/Tails/Textures/chr_tailsP_cloth.tres
+res://SonicAssets/Models/Tails/Textures/chr_tailsP_eyeL.tres
+res://SonicAssets/Models/Tails/Textures/chr_tailsP_eyeR.tres
+res://SonicAssets/Models/Tails/Textures/chr_tailsP_super_body.tres
+res://Generated/ShaderPrecompile/Materials/material_b691604f27e5408f.tres
+res://Generated/ShaderPrecompile/Materials/material_d70fc85278511546.tres
+res://Generated/ShaderPrecompile/Materials/material_a4d5f6be41c59d8d.tres
+res://Generated/ShaderPrecompile/Materials/material_d67d7fb8a49205f0.tres
+res://Generated/ShaderPrecompile/Materials/material_b6ae8f882ab20176.tres
+res://Generated/ShaderPrecompile/Materials/material_2108e6f5383e90d1.tres
+res://Generated/ShaderPrecompile/Materials/material_74dee919152d840d.tres
+res://Generated/ShaderPrecompile/Materials/material_2fbec7e710bf9a11.tres
+res://Generated/ShaderPrecompile/Materials/material_4330ac4d139dc8c4.tres
+res://Generated/ShaderPrecompile/Materials/material_2f8099318d0c4ca2.tres
+res://Generated/ShaderPrecompile/Materials/material_fc9f28ed6a8b64a2.tres
+res://Generated/ShaderPrecompile/Materials/material_1518aad3e0a36cdf.tres
+res://Generated/ShaderPrecompile/Materials/material_a307cf0b39ce6e0c.tres
+res://Generated/ShaderPrecompile/Materials/material_25e95866b96f8824.tres
+res://Generated/ShaderPrecompile/Materials/material_f34983a9e1a41b9f.tres
+res://Generated/ShaderPrecompile/Materials/material_2092895129966836.tres
+res://Generated/ShaderPrecompile/Materials/material_8e97941e744d357e.tres
+res://Generated/ShaderPrecompile/Materials/material_5497e29004cdd1b0.tres
+res://Generated/ShaderPrecompile/Materials/material_4b7763f63e587942.tres
+res://Generated/ShaderPrecompile/Materials/material_9dd1017fd030b0ba.tres
+res://Generated/ShaderPrecompile/Materials/material_c4f546422ac3bbe5.tres
+res://Generated/ShaderPrecompile/Materials/material_a0d79ec0464e320c.tres
+res://Generated/ShaderPrecompile/Materials/material_0a6d82a6541338e9.tres
+res://Generated/ShaderPrecompile/Materials/material_f73cb81efd3f2d19.tres
+res://Generated/ShaderPrecompile/Materials/material_6950ee5ebbceb5cc.tres
+res://Generated/ShaderPrecompile/Materials/material_f2511415303a45d7.tres
+res://Generated/ShaderPrecompile/Materials/material_c964242a77679f51.tres
+res://Generated/ShaderPrecompile/Materials/material_d6e2024ce163df45.tres
+res://Generated/ShaderPrecompile/Materials/material_dfbd8a1ec13d6476.tres
+res://Generated/ShaderPrecompile/Materials/material_0185cd67b383bf64.tres
+res://Generated/ShaderPrecompile/Materials/material_8edd23ff88d01569.tres
+res://Generated/ShaderPrecompile/Materials/material_62944968d5cc67d5.tres
+res://Generated/ShaderPrecompile/Materials/material_f388282f0700a038.tres
+res://Generated/ShaderPrecompile/Materials/material_f397c360560bbce6.tres
+res://Generated/ShaderPrecompile/Materials/material_9e3ac6dc29d1b16e.tres
+res://Generated/ShaderPrecompile/Materials/material_788d65bc5e7d338b.tres
+res://Generated/ShaderPrecompile/Materials/material_32727e2107526017.tres
+res://Generated/ShaderPrecompile/Materials/material_3a3355f1cc44f604.tres
+res://Generated/ShaderPrecompile/Materials/material_6bf659095bc3950f.tres
+res://Generated/ShaderPrecompile/Materials/material_6c9bd4763fe50434.tres
+res://Generated/ShaderPrecompile/Materials/material_1e701420d85c8cc5.tres
+res://Generated/ShaderPrecompile/Materials/material_ba0a4d7d4797a8b6.tres
+res://Generated/ShaderPrecompile/Materials/material_39f3345887c8649c.tres
+res://Generated/ShaderPrecompile/Materials/material_fabf3ffef40d9655.tres
+res://Generated/ShaderPrecompile/Materials/material_313483ed90c2ec38.tres
+res://Generated/ShaderPrecompile/Materials/material_9b628a91d9c0b805.tres
+res://Generated/ShaderPrecompile/Materials/material_f9850bbc8c743da7.tres
+res://Generated/ShaderPrecompile/Materials/material_7ee27cdf05af34eb.tres
+res://Generated/ShaderPrecompile/Materials/material_9d08857e0d21fb08.tres
+res://Generated/ShaderPrecompile/Materials/material_e6aa145ff8812f5d.tres
+res://Generated/ShaderPrecompile/Materials/material_e07315e5f510b546.tres
+res://Generated/ShaderPrecompile/Materials/material_c959ecda781b63f3.tres
+res://Generated/ShaderPrecompile/Materials/material_4545d74a91538f6c.tres
+res://Generated/ShaderPrecompile/Materials/material_7b99ab1a280b019a.tres
+res://Generated/ShaderPrecompile/Materials/material_3821205e06ad183f.tres
+res://Generated/ShaderPrecompile/Materials/material_e65946041c2f22fb.tres
+res://Generated/ShaderPrecompile/Materials/material_40034e5d0617b583.tres
+res://Generated/ShaderPrecompile/Materials/material_9de455b9e85e47af.tres
+res://Generated/ShaderPrecompile/Materials/material_2bae1de5db70fd7e.tres
+res://Generated/ShaderPrecompile/Materials/material_a322a7bd55b3afa3.tres
+res://Generated/ShaderPrecompile/Materials/material_c580269f8f80cb48.tres
+res://Generated/ShaderPrecompile/Materials/material_c5b6094b786eff92.tres
+res://Generated/ShaderPrecompile/Materials/material_d4e95c8fa3234347.tres
+res://Generated/ShaderPrecompile/Materials/material_13f33e304d3a89c0.tres
+res://Generated/ShaderPrecompile/Materials/material_3404dbdaedc0ccae.tres
+res://Generated/ShaderPrecompile/Materials/material_dbe4cede2d2c1f8d.tres
+res://Generated/ShaderPrecompile/Materials/material_e0a5282296ad83e1.tres
+res://Generated/ShaderPrecompile/Materials/material_6adb976fe31853f2.tres
+res://Generated/ShaderPrecompile/Materials/material_a0c60aa4e48f2b54.tres
+res://Generated/ShaderPrecompile/Materials/material_0465f9fc630436bd.tres
+res://Generated/ShaderPrecompile/Materials/material_dafa8cbfd0607333.tres
+res://Generated/ShaderPrecompile/Materials/material_fa4de57d4b423b2c.tres
+res://Generated/ShaderPrecompile/Materials/material_6704eb6108454460.tres
+res://Generated/ShaderPrecompile/Materials/material_45794122db313f74.tres
+res://Generated/ShaderPrecompile/Materials/material_fb18bf4d8b61267f.tres
+res://Generated/ShaderPrecompile/Materials/material_c22766d8561eae78.tres
+res://Generated/ShaderPrecompile/Materials/material_dc830107004ee3b0.tres
+res://Generated/ShaderPrecompile/Materials/material_36da627a1d41e99a.tres
+res://Generated/ShaderPrecompile/Materials/material_790d2ffdf402feaf.tres
+res://Generated/ShaderPrecompile/Materials/material_d63409ce910b9d88.tres
+res://Generated/ShaderPrecompile/Materials/material_09229194a8b45adc.tres
+res://Generated/ShaderPrecompile/Materials/material_6b650e117d711a5e.tres
+res://Generated/ShaderPrecompile/Materials/material_e7813e2325643bfb.tres
+res://Generated/ShaderPrecompile/Materials/material_cafb9dfd96b43c94.tres
+res://Generated/ShaderPrecompile/Materials/material_34e652aced227f6f.tres
+res://Generated/ShaderPrecompile/Materials/material_915fdb761479e4b0.tres
+res://Generated/ShaderPrecompile/Materials/material_ff3ca681a253a973.tres
+res://Generated/ShaderPrecompile/Materials/material_776dd8b85d9ca2e4.tres
+res://Generated/ShaderPrecompile/Materials/material_06fedbb7b8235b22.tres
+res://Generated/ShaderPrecompile/Materials/material_f3dda29002bc219f.tres
+res://Generated/ShaderPrecompile/Materials/material_4a6f054de49e3634.tres
+res://Generated/ShaderPrecompile/Materials/material_2e205d2d813a7165.tres
+res://Generated/ShaderPrecompile/Materials/material_1becf8b778736294.tres
+res://Generated/ShaderPrecompile/Materials/material_b64cf26f29606dc5.tres
+res://Generated/ShaderPrecompile/Materials/material_99c61266678aa78d.tres
+res://Generated/ShaderPrecompile/Materials/material_be473313ec368e13.tres
+res://Generated/ShaderPrecompile/Materials/material_c3b1bbdd7328000c.tres
+res://Generated/ShaderPrecompile/Materials/material_6b73f684949aab49.tres
+res://Generated/ShaderPrecompile/Materials/material_7a03fb91fd44695a.tres
+res://Generated/ShaderPrecompile/Materials/material_14250122fd59c900.tres
+res://Generated/ShaderPrecompile/Materials/material_cb28e4194cf1907d.tres
+res://Generated/ShaderPrecompile/Materials/material_d37a1ecadd51a567.tres
+res://Generated/ShaderPrecompile/Materials/material_b16540ad37cba18f.tres
+res://Generated/ShaderPrecompile/Materials/material_aa600bb13b9493e3.tres
+res://Generated/ShaderPrecompile/Materials/material_3af71641c4cee9b3.tres
+res://Generated/ShaderPrecompile/Materials/material_768472aca465f2fc.tres
+res://Generated/ShaderPrecompile/Materials/material_bd7a1d7c86fd9f63.tres
+res://Generated/ShaderPrecompile/Materials/material_f8cd7b54c7ebc6bb.tres
+res://Generated/ShaderPrecompile/Materials/material_1cccdd9c347f7045.tres
+res://Generated/ShaderPrecompile/Materials/material_b16f4b3509a71317.tres
+res://Generated/ShaderPrecompile/Materials/material_acd451c1ffdfbd24.tres
+res://Generated/ShaderPrecompile/Materials/material_92a402337bc1ed3b.tres
+res://Generated/ShaderPrecompile/Materials/material_5f1c087544a153f0.tres
+res://Generated/ShaderPrecompile/Materials/material_c9ef5e9851ebae33.tres
+res://Generated/ShaderPrecompile/Materials/material_c071b26a2b58d6b5.tres
+res://Generated/ShaderPrecompile/Materials/material_6332cacaa6eb5216.tres
+res://Generated/ShaderPrecompile/Materials/material_cc5a92ffd7568f85.tres
+res://Generated/ShaderPrecompile/Materials/material_ca00cbbcc7683713.tres
+res://Generated/ShaderPrecompile/Materials/material_dbc544f8021d4b1c.tres
+res://Generated/ShaderPrecompile/Materials/material_c5430c2be19d211f.tres
+res://Generated/ShaderPrecompile/Materials/material_e217027c471446be.tres
+res://Generated/ShaderPrecompile/Materials/material_c41a2ca5b1e39221.tres
+res://Generated/ShaderPrecompile/Materials/material_bbf561428bcb7b4c.tres
+res://Generated/ShaderPrecompile/Materials/material_fb6fa52cd55bfe68.tres
+res://Generated/ShaderPrecompile/Materials/material_79ee7719fb22d6ed.tres
+res://Generated/ShaderPrecompile/Materials/material_311d38773d6fad3c.tres
+res://Generated/ShaderPrecompile/Materials/material_2267e10a29d0d96c.tres
+res://Generated/ShaderPrecompile/Materials/material_832acbb5bf84c693.tres
+res://Generated/ShaderPrecompile/Materials/material_6432988233ab8f1a.tres
+res://Generated/ShaderPrecompile/Materials/material_8e33ab7e774f1ac1.tres
+res://Generated/ShaderPrecompile/Materials/material_453a22f3eea64128.tres
+res://Generated/ShaderPrecompile/Materials/material_cfa07aefc87eeaa3.tres
+res://Generated/ShaderPrecompile/Materials/material_1674c01aeba97165.tres
+res://Generated/ShaderPrecompile/Materials/material_e7003be2ce884826.tres
+res://Generated/ShaderPrecompile/Materials/material_11395d69587a4415.tres
+res://Generated/ShaderPrecompile/Materials/material_d7d8b1e4bcc2b323.tres
+res://Generated/ShaderPrecompile/Materials/material_1dcf0389a829626c.tres
+res://Generated/ShaderPrecompile/Materials/material_710097a829ffb1af.tres
+res://Generated/ShaderPrecompile/Materials/material_e34bf4565733e3ce.tres
+res://Generated/ShaderPrecompile/Materials/material_3a28eda88b99bb51.tres
+res://Generated/ShaderPrecompile/Materials/material_1c2ccbbb785a81d5.tres
+res://Generated/ShaderPrecompile/Materials/material_17aee7016c9088d1.tres
+res://Generated/ShaderPrecompile/Materials/material_cdbc8555ef91314f.tres
+res://Generated/ShaderPrecompile/Materials/material_12fa86cf15bb7327.tres
+res://Generated/ShaderPrecompile/Materials/material_2a45a3c71ac5ea6e.tres
+res://Generated/ShaderPrecompile/Materials/material_e19f6c5e04c017b4.tres
+res://Generated/ShaderPrecompile/Materials/material_d6c617a3ad3c951e.tres
+res://Generated/ShaderPrecompile/Materials/material_f7262341a7c27e24.tres
+res://Generated/ShaderPrecompile/Materials/material_a57d751ff3a28428.tres
+res://Generated/ShaderPrecompile/Materials/material_8f322ac9f39c32f0.tres
+res://Generated/ShaderPrecompile/Materials/material_c85b2fda76f7f3f4.tres
+res://Generated/ShaderPrecompile/Materials/material_4a992226f0f7d292.tres
+res://Generated/ShaderPrecompile/Materials/material_e939a09522a8ed1d.tres
+res://Generated/ShaderPrecompile/Materials/material_0eafedba1a10b528.tres
+res://Generated/ShaderPrecompile/Materials/material_b74d10edfecfc267.tres
+res://Generated/ShaderPrecompile/Materials/material_193c258254df4428.tres
+res://Generated/ShaderPrecompile/Materials/material_e13834f69cc63dd6.tres
+res://Generated/ShaderPrecompile/Materials/material_d41368e679d47b49.tres
+res://Generated/ShaderPrecompile/Materials/material_9b279853d23b7b82.tres
+res://Generated/ShaderPrecompile/Materials/material_a5145d6e6e7139d2.tres
+res://Generated/ShaderPrecompile/Materials/material_7befeeb97a7260e5.tres
+res://Generated/ShaderPrecompile/Materials/material_ced2b8502cc04259.tres
+res://Generated/ShaderPrecompile/Materials/material_bb1b36342de89326.tres
+res://Generated/ShaderPrecompile/Materials/material_e4c3bc7a2c81fd61.tres
+res://Generated/ShaderPrecompile/Materials/material_d31095d3428165c6.tres
+res://Generated/ShaderPrecompile/Materials/material_f0d07465eba2b210.tres
+res://Generated/ShaderPrecompile/Materials/material_4d7171608f122c49.tres
+res://Generated/ShaderPrecompile/Materials/material_be9f9e05833e7bfa.tres
+res://Generated/ShaderPrecompile/Materials/material_dcd498f2f4baffcb.tres
+res://Generated/ShaderPrecompile/Materials/material_b1b71ce8b4121005.tres
+res://Generated/ShaderPrecompile/Materials/material_4c27b42f0a086759.tres
+res://Generated/ShaderPrecompile/Materials/material_9a166533e386fad6.tres
+res://Generated/ShaderPrecompile/Materials/material_5ff24c22180ef7c4.tres
+res://Generated/ShaderPrecompile/Materials/material_09f16dfcf1abfb30.tres
+res://Generated/ShaderPrecompile/Materials/material_38dadee3cb4cb881.tres
+res://Generated/ShaderPrecompile/Materials/material_ad0b55a02f1866e4.tres
+res://Generated/ShaderPrecompile/Materials/material_5f9b5082db9829f0.tres
+res://Generated/ShaderPrecompile/Materials/material_b10a948b7e8bc3f6.tres
+res://Generated/ShaderPrecompile/Materials/material_6c16e0e7ed94bdcf.tres
+res://Generated/ShaderPrecompile/Materials/material_b5380afafca428b8.tres
+res://Generated/ShaderPrecompile/Materials/material_a0e42935e3fd8a14.tres
+res://Generated/ShaderPrecompile/Materials/material_3dad1fd863c16c00.tres
+res://Generated/ShaderPrecompile/Materials/material_f9812627105b65be.tres
+res://Generated/ShaderPrecompile/Materials/material_8644c7a77aa58cc2.tres
+res://Generated/ShaderPrecompile/Materials/material_6baf4ba47f795079.tres
+res://Generated/ShaderPrecompile/Materials/material_9cb61b2ab2aebb05.tres
+res://SonicAssets/Models/Shadow/Shadow_model.tscn::StandardMaterial3D_ck1y5
+res://SonicAssets/Models/Shadow/Shadow_model.tscn::ShaderMaterial_d20gh
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_6vdn1
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_pmh7j
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_ck1y5
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_nrqo5
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_0dpmg
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross HV Sound.tscn::ParticleProcessMaterial_s7dc5
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross HV Sound.tscn::StandardMaterial3D_g2a7t
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross HV Sound.tscn::ParticleProcessMaterial_r0su7
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross HV Sound.tscn::ParticleProcessMaterial_d4chq
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross HV Sound.tscn::StandardMaterial3D_3ctxt
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross VH.tscn::ParticleProcessMaterial_lmplo
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross VH.tscn::StandardMaterial3D_dd8jy
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross VH.tscn::ParticleProcessMaterial_gh6qy
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross VH.tscn::StandardMaterial3D_a0ibt
+res://SonicAssets/Prefabs/Particles/TeleportCross/[Particle] Teleport Cross VH.tscn::ParticleProcessMaterial_ogegs
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_wjr38
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_amd6a
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_57tsf
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_rhfmy
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_71tld
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_gnk6s
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_mcrji
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_7q5tg
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_wfr1m
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ShaderMaterial_p5w88
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_xfi8d
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_h45sc
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_xw14s
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_ed2og
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::ParticleProcessMaterial_hep8d
+res://SonicAssets/Prefabs/Player/player_shadow.tscn::StandardMaterial3D_pohqo
+res://SonicAssets/Models/Tails/tails.glb::StandardMaterial3D_j12vd
+res://SonicAssets/Models/Tails/tails.glb::StandardMaterial3D_3hq7f
+res://SonicAssets/Models/Tails/tails.glb::StandardMaterial3D_3ypcr
+res://SonicAssets/Models/Tails/tails.glb::StandardMaterial3D_0q4o8
+res://SonicAssets/Models/Guns/Cyblaster/Cyblaster.glb::StandardMaterial3D_7vqd4
+res://SonicAssets/Models/Tails/tails_model.tscn::ShaderMaterial_vetbj
+res://SonicAssets/Models/Tails/tails_model.tscn::StandardMaterial3D_ck1y5
+res://SonicAssets/Models/Tails/tails_model.tscn::ShaderMaterial_5bb24
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ShaderMaterial_fj77o
+res://SonicAssets/Prefabs/Player/player_tails.tscn::StandardMaterial3D_ck1y5
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_fj77o
+res://SonicAssets/Prefabs/Player/player_tails.tscn::StandardMaterial3D_0dpmg
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::ParticleProcessMaterial_bty8h
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::StandardMaterial3D_2b5rk
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::ParticleProcessMaterial_jjvtl
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::StandardMaterial3D_7c0fl
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::ParticleProcessMaterial_jqcm2
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::ParticleProcessMaterial_bknwx
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::StandardMaterial3D_nbcfk
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::ParticleProcessMaterial_uwnnn
+res://SonicAssets/Prefabs/Particles/Explosion2/[Particles] Explosion2_Damaging_Onlyenemies.tscn::StandardMaterial3D_j2mxy
+res://SonicAssets/Models/Guns/Missile/missile.glb::StandardMaterial3D_2787u
+res://SonicAssets/Prefabs/Player/UsedByPlayer/homing_missile.tscn::ParticleProcessMaterial_8es5e
+res://SonicAssets/Prefabs/Player/UsedByPlayer/homing_missile.tscn::StandardMaterial3D_2pfrs
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_wjr38
+res://SonicAssets/Prefabs/Player/player_tails.tscn::StandardMaterial3D_amd6a
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_57tsf
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_pfij6
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_71tld
+res://SonicAssets/Prefabs/Player/player_tails.tscn::StandardMaterial3D_gnk6s
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_r3sy2
+res://SonicAssets/Prefabs/Player/player_tails.tscn::StandardMaterial3D_axb17
+res://SonicAssets/Prefabs/Player/player_tails.tscn::ParticleProcessMaterial_ju2vm
+res://SonicAssets/Prefabs/Player/player_tails.tscn::StandardMaterial3D_pohqo
+res://SonicAssets/Stages/Death Egg/Models/space.tres
+res://SonicAssets/Stages/SpecialStage/SS1/SS1Sky.tres
+res://SonicAssets/Stages/SpecialStage/SS2/SS2Sky.tres
+res://SonicAssets/Stages/SpecialStage/SS3/SS3Sky.tres
+res://SonicAssets/Stages/SpecialStage/SS4/SS4Sky.tres
+res://SonicAssets/Stages/SpecialStage/SS5/SS5Sky.tres
+res://SonicAssets/Stages/SpecialStage/SS6/SS6Sky.tres
+res://SonicAssets/Stages/SpecialStage/SS7/SS7Sky.tres
+res://Generated/ShaderPrecompile/Materials/material_2cf0990d3795a911.tres
+res://Generated/ShaderPrecompile/Materials/material_56fa18819531d420.tres
+res://Generated/ShaderPrecompile/Materials/material_400065da204f04a6.tres
+res://Generated/ShaderPrecompile/Materials/material_0073d745a9b1c419.tres
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_p4k6r
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_qivqg
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_lpdym
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_aiccf
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_nn5ni
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_jl3ta
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_3y13p
+res://.godot/imported/DigitalSea.blend-32bfbf237b75e5d9ed759debcfbe721e.scn::StandardMaterial3D_5uje5
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_gc1yd
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_3j5wo
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_7wv5l
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_k7uan
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_2jwnp
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_xyehc
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_v2vsb
+res://.godot/imported/DigitalSea2.blend-eb9483cd810d89c2d209a1e75ce9f1e1.scn::StandardMaterial3D_wup4p
+res://.godot/imported/DigitalSea2.glb-cc7976976da701091f085cbc1880cbd1.scn::StandardMaterial3D_k5dwb
+res://.godot/imported/DigitalSea2.glb-cc7976976da701091f085cbc1880cbd1.scn::StandardMaterial3D_oj0jc
+res://.godot/imported/DigitalSea2.glb-cc7976976da701091f085cbc1880cbd1.scn::StandardMaterial3D_wkdwc
+res://.godot/imported/DigitalSea2.glb-cc7976976da701091f085cbc1880cbd1.scn::StandardMaterial3D_4l1gs
+res://.godot/imported/DigitalSea2.glb-cc7976976da701091f085cbc1880cbd1.scn::StandardMaterial3D_bnqtn
+res://.godot/imported/Arrow.blend-fd8cff1bcc0f441d9eb8347c81ac8b9a.scn::StandardMaterial3D_w01v5
+res://.godot/imported/Arrow.blend-fd8cff1bcc0f441d9eb8347c81ac8b9a.scn::StandardMaterial3D_hkvf4
+res://.godot/imported/DiscoHillB1.blend-bdebbf318f0ecb3f82d510fd38da4880.scn::StandardMaterial3D_eknmp
+res://.godot/imported/DiscoHillB1.blend-bdebbf318f0ecb3f82d510fd38da4880.scn::StandardMaterial3D_pbyir
+res://.godot/imported/Disc.blend-2c471492da82acd848b60f36204c2dcc.scn::StandardMaterial3D_luy1f
+res://.godot/imported/Disc.blend-2c471492da82acd848b60f36204c2dcc.scn::StandardMaterial3D_xyhpk
+res://.godot/imported/Disc.blend-2c471492da82acd848b60f36204c2dcc.scn::StandardMaterial3D_pnubr
+res://.godot/imported/DiscDrive.blend-6129dafb13fb25e516c6b15b6e8077aa.scn::StandardMaterial3D_vrxwv
+res://.godot/imported/DiscDrive.blend-6129dafb13fb25e516c6b15b6e8077aa.scn::StandardMaterial3D_sccfc
+res://.godot/imported/DiscDrive.blend-6129dafb13fb25e516c6b15b6e8077aa.scn::StandardMaterial3D_7b4yf
+res://.godot/imported/DiscDrive.blend-6129dafb13fb25e516c6b15b6e8077aa.scn::StandardMaterial3D_o5t3m
+res://.godot/imported/DiscDrive.blend-6129dafb13fb25e516c6b15b6e8077aa.scn::StandardMaterial3D_2alpa
+res://.godot/imported/GetDashy.blend-f2b67e1e6ec4dc96856bf458a82f3f98.scn::StandardMaterial3D_7jcl8
+res://.godot/imported/GetDashy.blend-f2b67e1e6ec4dc96856bf458a82f3f98.scn::StandardMaterial3D_tfsbw
+res://.godot/imported/GetRolly.blend-a847e95d0eed52811de40c8ae258d746.scn::StandardMaterial3D_uq3kp
+res://.godot/imported/GetRolly.blend-a847e95d0eed52811de40c8ae258d746.scn::StandardMaterial3D_jrdqu
+res://.godot/imported/Hub.blend-2b90e0f85c2889a92e521bdd3bb01001.scn::StandardMaterial3D_c0222
+res://.godot/imported/Hub.blend-2b90e0f85c2889a92e521bdd3bb01001.scn::StandardMaterial3D_27s2t
+res://.godot/imported/Hub.blend-2b90e0f85c2889a92e521bdd3bb01001.scn::StandardMaterial3D_obxdd
+res://.godot/imported/Hub.blend-2b90e0f85c2889a92e521bdd3bb01001.scn::StandardMaterial3D_ncg7u
+res://.godot/imported/Hub.blend-2b90e0f85c2889a92e521bdd3bb01001.scn::StandardMaterial3D_wspn6
+res://.godot/imported/1.glb-d447e60e4643569e6af2470cd74972e6.scn::StandardMaterial3D_1b24a
+res://.godot/imported/1.glb-d447e60e4643569e6af2470cd74972e6.scn::StandardMaterial3D_ti06p
+res://.godot/imported/1.glb-d447e60e4643569e6af2470cd74972e6.scn::StandardMaterial3D_loj1o
+res://.godot/imported/2.glb-3657ce8580cb55d75edeee25276059d0.scn::StandardMaterial3D_2dgpa
+res://.godot/imported/2.glb-3657ce8580cb55d75edeee25276059d0.scn::StandardMaterial3D_63cbx
+res://.godot/imported/2.glb-3657ce8580cb55d75edeee25276059d0.scn::StandardMaterial3D_4uhyi
+res://.godot/imported/EggmanLogo.glb-46643eeeaa03ef50d408a01f4fda11d7.scn::StandardMaterial3D_u700j
+res://.godot/imported/EggmanLogo.glb-46643eeeaa03ef50d408a01f4fda11d7.scn::StandardMaterial3D_emyqk
+res://.godot/imported/skull.glb-fb51946a985c0263af6064860959c83e.scn::StandardMaterial3D_31o0y
+res://.godot/imported/Seabed.glb-bb16d3477d894d54567a327db4aa8467.scn::StandardMaterial3D_ykpx3
+res://.godot/imported/NewLevelAct1.blend-b66aae1eada12dcc60aee129b362ce7a.scn::StandardMaterial3D_p5u8u
+res://.godot/imported/NewLevelAct1.blend-b66aae1eada12dcc60aee129b362ce7a.scn::StandardMaterial3D_pcbso
+res://.godot/imported/NewLevelAct1.blend-b66aae1eada12dcc60aee129b362ce7a.scn::StandardMaterial3D_syn6i
+res://.godot/imported/NewLevelAct1.blend-b66aae1eada12dcc60aee129b362ce7a.scn::StandardMaterial3D_5i276
+res://.godot/imported/NewLevelAct1.glb-026099d1b598e290e62fcd56c6f12a23.scn::StandardMaterial3D_6qj2i
+res://.godot/imported/NewLevelAct1.glb-026099d1b598e290e62fcd56c6f12a23.scn::StandardMaterial3D_saba5
+res://.godot/imported/TestLevelFloor.blend-829c41790be30d14e7f638ced914fee2.scn::StandardMaterial3D_y4ipd
+res://.godot/imported/StartArrow.blend-2aad6b1aeecfa981f1315d7dba217b4a.scn::StandardMaterial3D_h53ur
+res://.godot/imported/FlatPlane.glb-940496301d1c08eeb3e41534f747cd93.scn::StandardMaterial3D_t70wm
+res://.godot/imported/superaura.blend-a9e852ae5284cf9c3d9cdde25b05d224.scn::StandardMaterial3D_rmien
+res://.godot/imported/BigArm.glb-cffca43bc1f18796351f2be0529327d2.scn::StandardMaterial3D_l8hg8
+res://.godot/imported/BigArm.glb-cffca43bc1f18796351f2be0529327d2.scn::StandardMaterial3D_hwmn5
+res://.godot/imported/EggMobile.glb-1794a789aecdd9dffdc9269203013952.scn::StandardMaterial3D_vkfx1
+res://.godot/imported/EggMobile.glb-1794a789aecdd9dffdc9269203013952.scn::StandardMaterial3D_oocdf
+res://.godot/imported/EggMobile.glb-1794a789aecdd9dffdc9269203013952.scn::StandardMaterial3D_qsnur
+res://.godot/imported/EggMobile.glb-1794a789aecdd9dffdc9269203013952.scn::StandardMaterial3D_6a4o3
+res://.godot/imported/EggMobile.glb-1794a789aecdd9dffdc9269203013952.scn::StandardMaterial3D_wfjor
+res://.godot/imported/EggMobile.glb-1794a789aecdd9dffdc9269203013952.scn::StandardMaterial3D_ltdx8
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_tc8h1
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_ptufk
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_j72yv
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_g7tsc
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_w2gbs
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_3arpl
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_ql723
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_r07uq
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_vx6bw
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_b1ype
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_6uxb0
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_p2sos
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_itfeu
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_atoha
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_5ufhd
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_g2ptv
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_r7cqr
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_3ud3p
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_4hgo2
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_k34hy
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_an02o
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_ig8uh
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_o6ly3
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_yxxlc
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_tffsn
+res://.godot/imported/Eggman.glb-d04e9a9e67bcde34e1338c597ec2c341.scn::StandardMaterial3D_4dd8t
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_oxbs1
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_p4sfp
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_megeb
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_p4er7
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_4m1f6
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_p7wmi
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_es872
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_nrdl5
+res://.godot/imported/SuperEggRobot.blend-c9965b0f49934a5136d2a9598e7b548c.scn::StandardMaterial3D_8hy50
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_h7g7d
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_c14g7
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_fi85x
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_na4bk
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_ity6w
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_8g3qi
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_dtcsi
+res://.godot/imported/EnemyCopSpeeder.blend-ec995307b7fc12115bd6b2dd8ad7834d.scn::StandardMaterial3D_itxfy
+res://.godot/imported/Cyblaster.glb-87f8d44f4971a062aac971f6af414aa2.scn::StandardMaterial3D_7vqd4
+res://.godot/imported/missile.glb-c67ef1b5810faa2690c319ce1728b13f.scn::StandardMaterial3D_2787u
+res://.godot/imported/DashRingDreamTeam.glb-2be39298efe315696e047cd24e39ebd5.scn::StandardMaterial3D_tbxnc
+res://.godot/imported/DashRingDreamTeam.glb-2be39298efe315696e047cd24e39ebd5.scn::StandardMaterial3D_5gf8s
+res://.godot/imported/GiantSpring.glb-192b294c17c90d3ea3b8b3eff9c2d121.scn::StandardMaterial3D_dk0lq
+res://.godot/imported/GiantSpring.glb-192b294c17c90d3ea3b8b3eff9c2d121.scn::StandardMaterial3D_wb7x1
+res://.godot/imported/checkpoint_l.blend-3fbd0df8f3aff76fe5918aaf17a97567.scn::StandardMaterial3D_kx6jp
+res://.godot/imported/checkpoint_l.blend-3fbd0df8f3aff76fe5918aaf17a97567.scn::StandardMaterial3D_t6pc1
+res://.godot/imported/checkpoint_l.blend-3fbd0df8f3aff76fe5918aaf17a97567.scn::StandardMaterial3D_4dnnk
+res://.godot/imported/checkpoint_r.blend-f4ee527864e41a9e0a3e5dd60757c3a7.scn::StandardMaterial3D_h0h6m
+res://.godot/imported/checkpoint_r.blend-f4ee527864e41a9e0a3e5dd60757c3a7.scn::StandardMaterial3D_yfacw
+res://.godot/imported/checkpoint_r.blend-f4ee527864e41a9e0a3e5dd60757c3a7.scn::StandardMaterial3D_go8yn
+res://.godot/imported/goal_ring.blend-ab9a87ea7d08320c6dc4d08e4419d8e2.scn::StandardMaterial3D_pty83
+res://.godot/imported/goal_ring.blend-ab9a87ea7d08320c6dc4d08e4419d8e2.scn::StandardMaterial3D_5wh80
+res://.godot/imported/goal_ring.blend-ab9a87ea7d08320c6dc4d08e4419d8e2.scn::StandardMaterial3D_jjwcg
+res://.godot/imported/grind_thorns.glb-07ae6bff5ade6c82bf1a03d86198516e.scn::StandardMaterial3D_8o61x
+res://.godot/imported/grind_thorns.glb-07ae6bff5ade6c82bf1a03d86198516e.scn::StandardMaterial3D_w58af
+res://.godot/imported/grind_thorns.glb-07ae6bff5ade6c82bf1a03d86198516e.scn::StandardMaterial3D_silrt
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_bdk41
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_qg6oy
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_6bm85
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_lvgum
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_ylon4
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_lihbo
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_hv5o5
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_bjhw7
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_y2ifw
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_6mil3
+res://.godot/imported/laserturret.glb-50e95b30b8240cb521a5fbad0efc39da.scn::StandardMaterial3D_b708y
+res://.godot/imported/thorncylinder.glb-e8d4641ac6df6d5762fc6cf859425b82.scn::StandardMaterial3D_oqs4c
+res://.godot/imported/thorncylinder.glb-e8d4641ac6df6d5762fc6cf859425b82.scn::StandardMaterial3D_it20l
+res://.godot/imported/thorncylinder.glb-e8d4641ac6df6d5762fc6cf859425b82.scn::StandardMaterial3D_6o31g
+res://.godot/imported/thorncylinder.glb-e8d4641ac6df6d5762fc6cf859425b82.scn::StandardMaterial3D_rr7sd
+res://.godot/imported/thorns.glb-6e7c2c3db192e150f964efd0b389f94e.scn::StandardMaterial3D_1tsww
+res://.godot/imported/thorns.glb-6e7c2c3db192e150f964efd0b389f94e.scn::StandardMaterial3D_0m4p4
+res://.godot/imported/Heart.glb-5cf42d0371ad6862057de8bcd8eecb9c.scn::StandardMaterial3D_w6aw4
+res://.godot/imported/Heart.glb-5cf42d0371ad6862057de8bcd8eecb9c.scn::StandardMaterial3D_sfg0u
+res://.godot/imported/Ring.blend-b70a23ec4723167b6216ab7acaccccb1.scn::StandardMaterial3D_c5uji
+res://.godot/imported/SpecialStageRing.blend-3ed4d8a56512597fa3bf11b784e2eb4f.scn::StandardMaterial3D_0marf
+res://.godot/imported/SpecialStageRing.blend-3ed4d8a56512597fa3bf11b784e2eb4f.scn::StandardMaterial3D_cc7nt
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_kgaoc
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_11hru
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_s2iq5
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_6eluj
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_ib2bt
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_iijdo
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_fli7a
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_s723y
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_r5h6y
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_4b4u0
+res://.godot/imported/SonicSuper.glb-e80a093743417226992fe79daec65528.scn::StandardMaterial3D_fh121
+res://.godot/imported/tails.glb-f99069033ba3da7ff4972b50d03bb7a6.scn::StandardMaterial3D_j12vd
+res://.godot/imported/tails.glb-f99069033ba3da7ff4972b50d03bb7a6.scn::StandardMaterial3D_3hq7f
+res://.godot/imported/tails.glb-f99069033ba3da7ff4972b50d03bb7a6.scn::StandardMaterial3D_3ypcr
+res://.godot/imported/tails.glb-f99069033ba3da7ff4972b50d03bb7a6.scn::StandardMaterial3D_0q4o8
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_rfdgb
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_nk25u
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_sjnri
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_ir81d
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_gdhau
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_7loao
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_epoxf
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_278fu
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_s536r
+res://.godot/imported/DeathEggBottom.glb-1cde43b7fab9e0db96653f5265e22fd7.scn::StandardMaterial3D_y5ck7
+res://.godot/imported/DeathEggSeparator.glb-34762b88ceeb73ee99b82c72612805f2.scn::StandardMaterial3D_acvet
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_seiqa
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_o5inc
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_1d5xg
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_v4icf
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_7x8ki
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_dcda6
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_uu3hq
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_yocv1
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_k8l60
+res://.godot/imported/DeathEggTop.glb-54575d2fed8e78c4ca340e7c5c487936.scn::StandardMaterial3D_4jjf7
+res://.godot/imported/DeathEggWeakSpot.glb-957abac72caea0a607a64d7eda57d974.scn::StandardMaterial3D_3866g
+res://.godot/imported/w6d01_col.glb-43c57b850ab5beb15b5f33e014293932.scn::StandardMaterial3D_24els

@@ -1,0 +1,25 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Gradient" id="Gradient_q1tyd"]
+offsets = PackedFloat32Array(0, 0.528017, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_ucgpu"]
+gradient = SubResource("Gradient_q1tyd")
+
+[sub_resource type="Curve" id="Curve_exg1k"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ins60"]
+curve = SubResource("Curve_exg1k")
+
+[resource]
+direction = Vector3(0, 10, 0)
+spread = 90.0
+initial_velocity_max = 10.0
+gravity = Vector3(0, 0, 0)
+scale_max = 2.0
+scale_curve = SubResource("CurveTexture_ins60")
+color_ramp = SubResource("GradientTexture1D_ucgpu")
+turbulence_influence_min = 0.0

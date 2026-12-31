@@ -1,0 +1,40 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Curve" id="Curve_gembk"]
+_limits = [0.0, 45.0, 0.0, 1.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1, 45), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_1toia"]
+curve = SubResource("Curve_gembk")
+
+[sub_resource type="Gradient" id="Gradient_wjunh"]
+offsets = PackedFloat32Array(0, 0.516216, 1)
+colors = PackedColorArray(0, 0, 0, 0, 0.451351, 0.451351, 0.451351, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_bnlsh"]
+gradient = SubResource("Gradient_wjunh")
+
+[sub_resource type="Curve" id="Curve_0s73i"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.750623, 1), 0.0, 0.0, 0, 0, Vector2(0.875312, 0.968421), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_ua5mm"]
+curve = SubResource("Curve_0s73i")
+
+[resource]
+lifetime_randomness = 1.0
+angle_min = -45.0
+angle_max = 45.0
+angle_curve = SubResource("CurveTexture_1toia")
+spread = 180.0
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+gravity = Vector3(0, 0, 0)
+scale_min = 5.0
+scale_max = 5.0
+scale_curve = SubResource("CurveTexture_ua5mm")
+color_ramp = SubResource("GradientTexture1D_bnlsh")
+sub_emitter_mode = 1
+sub_emitter_frequency = 8.0
+sub_emitter_keep_velocity = true

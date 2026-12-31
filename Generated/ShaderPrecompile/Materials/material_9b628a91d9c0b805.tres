@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Material" path="res://Materials/Outline.tres" id="1_lmm7m"]
+[ext_resource type="Shader" path="res://Shaders/UekawaShader.tres" id="2_77lha"]
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Interactables/textures/cmn_obj_spring_body_abd.dds" id="3_lil1p"]
+
+[resource]
+render_priority = 0
+next_pass = ExtResource("1_lmm7m")
+shader = ExtResource("2_77lha")
+shader_parameter/Albedo = ExtResource("3_lil1p")
+shader_parameter/DarkenThreshold = -0.75
+shader_parameter/HighlightThreashold = 0.3

@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Shaders/StandardWithUvScroll.tres" id="1_go585"]
+[ext_resource type="Texture2D" path="res://SonicAssets/Models/Sonic/textures/epm_ch_sng_yh1_spinball1.dds" id="2_ppm4m"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_go585")
+shader_parameter/ScrollSpeed = Vector2(-10, 0)
+shader_parameter/Albedo = ExtResource("2_ppm4m")
+shader_parameter/Metallic = 0.0
+shader_parameter/Roughness = 1.0
+shader_parameter/Specular = 0.5

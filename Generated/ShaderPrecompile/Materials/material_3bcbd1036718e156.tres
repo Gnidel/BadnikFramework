@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Games/Example game/Levels/DiscoHill/Models/textures/DiscoPanelRoad1_a.png" id="1_tn71p"]
+
+[resource]
+resource_name = "Road"
+cull_mode = 2
+albedo_texture = ExtResource("1_tn71p")
+roughness = 0.5

@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://SonicAssets/Prefabs/Particles/StepSmoke/ef_wc_com_wt1_smk4dot.png" id="1_r1ii7"]
+
+[resource]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(1, 1, 1, 0.2509804)
+albedo_texture = ExtResource("1_r1ii7")
+billboard_mode = 3
+billboard_keep_scale = true
+particles_anim_h_frames = 2
+particles_anim_v_frames = 2
+particles_anim_loop = false
+distance_fade_mode = 1
+distance_fade_min_distance = 1.0

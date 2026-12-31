@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Shaders/WaterFilter.tres" id="1_qqgp7"]
+
+[resource]
+shader = ExtResource("1_qqgp7")
+shader_parameter/DeformTimeScale2 = Vector2(-0.2, -0.2)
+shader_parameter/DeformTimeScale1 = Vector2(0.1, 0.1)
+shader_parameter/Color1 = Color(0, 0.67429, 0.67429, 1)
+shader_parameter/Scroll1 = Vector2(0.01, 0.01)
+shader_parameter/Scroll2 = Vector2(-0.02, -0.02)
+shader_parameter/Color2 = Color(0, 0.307502, 0.800272, 1)
+shader_parameter/Opacity = 0.1

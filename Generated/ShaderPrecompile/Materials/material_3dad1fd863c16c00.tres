@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://Shaders/RetroFilter.tres" id="1_c6fo1"]
+
+[resource]
+shader = ExtResource("1_c6fo1")
+shader_parameter/Resolution = Vector2(320, 244)
+shader_parameter/RedOffset = Vector2(-0.001, 0)
+shader_parameter/GreenOffset = Vector2(0.001, 0)
+shader_parameter/BlueOffset = Vector2(0.001, 0)
+shader_parameter/Strength = 0.5
+shader_parameter/ColorsCountPerChannel = 8.0
